@@ -94096,12 +94096,12 @@
     "ckOpIndv": [],
     "ckSelfIndv": [],
     "createdAt": "0",
-    "detail": "毅力発動によるHP回復效果量をアップ",
+    "detail": "毅力发动时的生命值回复效果量提升",
     "effectList": [],
     "iconId": 438,
     "id": 5558,
     "maxRate": 5000,
-    "name": "毅力回復量アップ",
+    "name": "毅力回复量提升",
     "script": "",
     "tvals": [],
     "type": 122,
@@ -103930,12 +103930,12 @@
     "ckOpIndv": [],
     "ckSelfIndv": [],
     "createdAt": "0",
-    "detail": "除自身以外己方全体的毅力発動前、対象の毅力回復量をアップ＆攻击力提升",
+    "detail": "除自身以外己方全体的毅力发动前，提升对象的毅力回复量＆攻击力提升",
     "effectList": [],
     "iconId": 438,
     "id": 6002,
     "maxRate": 0,
-    "name": "骑士叙勋",
+    "name": "骑士授勋",
     "script": "",
     "tvals": [],
     "type": 245,
@@ -103968,12 +103968,12 @@
     "ckOpIndv": [],
     "ckSelfIndv": [],
     "createdAt": "0",
-    "detail": "回合结束时，自身のHPが減少する(视为强化)【负面效果】",
+    "detail": "回合结束时，自身的生命值减少(视为强化)【负面效果】",
     "effectList": [],
     "iconId": 525,
     "id": 6004,
     "maxRate": 0,
-    "name": "毎ターン生命值减少",
+    "name": "每回合生命值减少",
     "script": "",
     "tvals": [],
     "type": 8,
@@ -103988,12 +103988,12 @@
     "ckOpIndv": [],
     "ckSelfIndv": [],
     "createdAt": "0",
-    "detail": "回合经过后，自身に〔湖水の夢〕状態<特殊な睡眠状態、耐性無効・解除不能・生贄選択不能・无法Order Change>を付与",
+    "detail": "回合经过后，付与自身〔湖水之梦〕状态<特殊的睡眠状态，耐性无效、无法解除、无法选择活祭、无法Order Change>",
     "effectList": [],
     "iconId": 525,
     "id": 6005,
     "maxRate": 0,
-    "name": "エニス・グイトリン",
+    "name": "厄尼斯·格威德林",
     "script": "",
     "tvals": [],
     "type": 76,
@@ -104112,12 +104112,12 @@
     "ckOpIndv": [],
     "ckSelfIndv": [],
     "createdAt": "0",
-    "detail": "行動不能になる(特殊な睡眠状態、耐性無効・解除不能・生贄選択不能・无法Order Change)",
+    "detail": "无法行动(特殊的睡眠状态，耐性无效、无法解除、无法选择活祭、无法Order Change)",
     "effectList": [],
     "iconId": 558,
     "id": 6011,
     "maxRate": 0,
-    "name": "湖水の夢",
+    "name": "湖水之梦",
     "script": {
       "DamageRelease": -1
     },
@@ -104138,12 +104138,12 @@
     "ckOpIndv": [],
     "ckSelfIndv": [],
     "createdAt": "0",
-    "detail": "行動不能になる(特殊な睡眠状態、耐性無効・解除不能・生贄選択不能・无法Order Change)",
+    "detail": "无法行动(特殊的睡眠状态，耐性无效、无法解除、无法选择活祭、无法Order Change)",
     "effectList": [],
     "iconId": 558,
     "id": 6012,
     "maxRate": 0,
-    "name": "湖水の夢",
+    "name": "湖水之梦",
     "script": {
       "DamageRelease": -1
     },
@@ -108905,7 +108905,7 @@
     "iconId": 331,
     "id": 30203,
     "maxRate": 0,
-    "name": "无暇的间距（暗）",
+    "name": "无瑕的间距（暗）",
     "script": {
       "checkIndvType": 2
     },
@@ -123780,7 +123780,7 @@
     "maxRate": 0,
     "name": "每回合发动",
     "script": {
-      "INDIVIDUALITIE_AND": "-3045,-3025"
+      "INDIVIDUALITIE_OR": "-3045,-3025"
     },
     "tvals": [],
     "type": 85,
@@ -123802,7 +123802,7 @@
     "maxRate": 0,
     "name": "每回合发动",
     "script": {
-      "INDIVIDUALITIE_AND": "-3045,-3025"
+      "INDIVIDUALITIE_OR": "-3045,-3025"
     },
     "tvals": [],
     "type": 85,
@@ -123824,7 +123824,7 @@
     "maxRate": 0,
     "name": "每回合发动",
     "script": {
-      "INDIVIDUALITIE_AND": "-3045,-3025"
+      "INDIVIDUALITIE_OR": "-3045,-3025"
     },
     "tvals": [],
     "type": 85,
@@ -127156,7 +127156,7 @@
     "maxRate": 5000,
     "name": "红鬼",
     "script": {
-      "INDIVIDUALITIE_AND": "-2826,-3010,-3011,-3015,-3020,-3025,-3026,-3045"
+      "INDIVIDUALITIE_OR": "-2826,-3010,-3011,-3015,-3020,-3025,-3026,-3045"
     },
     "tvals": [],
     "type": 70,
@@ -127180,7 +127180,7 @@
     "maxRate": 5000,
     "name": "炎舞",
     "script": {
-      "INDIVIDUALITIE_AND": "-2826,-3010,-3011,-3015,-3020,-3025,-3026,-3045"
+      "INDIVIDUALITIE_OR": "-2826,-3010,-3011,-3015,-3020,-3025,-3026,-3045"
     },
     "tvals": [],
     "type": 70,
@@ -186801,7 +186801,7 @@
     "maxRate": 0,
     "name": "鹰之巢的洗礼",
     "script": {
-      "INDIVIDUALITIE_AND": "-3025,-3045,-6040"
+      "INDIVIDUALITIE_OR": "-3025,-3045,-6040"
     },
     "tvals": [],
     "type": 40,
