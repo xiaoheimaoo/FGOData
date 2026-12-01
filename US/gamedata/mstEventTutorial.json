@@ -45,6 +45,42 @@
   },
   {
     "targetIds": [
+      "[9184]"
+    ],
+    "condIds": [
+      3001327
+    ],
+    "imageIds": [],
+    "textJson": [
+      {
+        "rects": [],
+        "text": "In each Recollection Quest, if the original quest allowed for Recommended Support, you can use the Recommended Support settings configured for that quest.\n\nIf you want to use Recommended Support settings for a Recollection Quest, please set them up in the original quest first.",
+        "textPos": [
+          0,
+          30
+        ],
+        "dlgFontSize": 26,
+        "title": "Recommended Support",
+        "ptPos": [
+          0,
+          0
+        ]
+      }
+    ],
+    "script": {},
+    "eventId": -133,
+    "flagType": 65,
+    "num": 1,
+    "priority": 0,
+    "openType": 18,
+    "condType": 1,
+    "condValue": 1,
+    "condValue2": 0,
+    "condValue3": 0,
+    "flag": 0
+  },
+  {
+    "targetIds": [
       "[]"
     ],
     "condIds": [],
@@ -601,7 +637,12 @@
       "[3000908,6]",
       "[3000920,2]",
       "[3000920,4]",
-      "[3001007,2]"
+      "[3001007,2]",
+      "[3001303,5]",
+      "[3001311,2]",
+      "[3001311,5]",
+      "[3001320,6]",
+      "[3001326,1]"
     ],
     "condIds": [],
     "imageIds": [
@@ -4587,7 +4628,7 @@
   },
   {
     "targetIds": [
-      "[10807]"
+      "[10817]"
     ],
     "condIds": [],
     "imageIds": [
@@ -27946,6 +27987,41 @@
     ],
     "script": {},
     "eventId": 80502,
+    "flagType": 65,
+    "num": 1,
+    "priority": 2,
+    "openType": 2,
+    "condType": 113,
+    "condValue": 0,
+    "condValue2": 0,
+    "condValue3": 0,
+    "flag": 0
+  },
+  {
+    "targetIds": [
+      "[]"
+    ],
+    "condIds": [
+      20139202
+    ],
+    "imageIds": [],
+    "textJson": [
+      {
+        "text": "Lostbelt No.7 Clear Support Campaign Recollection Quest Unlocked!\n\nNow that you've cleared \"Lostbelt No.7,\" you can access its [FFA500]\"Recollection Quest\" on the \"Lostbelt No.7\" map.[-]\n\n[FFA500]Access the \"Recollection Quest\" to revisit the most memorable adventures and battles from \"Lostbelt No.7.\"[-]\n\nIf you're confident in your skills and in the mood for a challenge, you can also try your hand at the ultra-high difficulty \"Super Recollection Quest!\"\n\n",
+        "dlgFontSize": 20,
+        "rects": [],
+        "textPos": [
+          0,
+          30
+        ],
+        "ptPos": [
+          0,
+          0
+        ]
+      }
+    ],
+    "script": {},
+    "eventId": 80509,
     "flagType": 65,
     "num": 1,
     "priority": 2,
