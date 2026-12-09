@@ -8124,10 +8124,10 @@
     "script": {
       "HideInAnimNode": "en_body",
       "supportLimitCountToDispLimitCount": 1,
+      "cameraActionId": 574,
       "assumedEffectId": [
         2050001
-      ],
-      "cameraActionId": 574
+      ]
     },
     "id": 205000,
     "baseSvtId": 205000,
@@ -11791,8 +11791,8 @@
     ],
     "script": {
       "HideInAnimNode": "en_body",
-      "supportLimitCountToDispLimitCount": 1,
-      "cameraActionId": 444
+      "cameraActionId": 444,
+      "supportLimitCountToDispLimitCount": 1
     },
     "id": 304800,
     "baseSvtId": 304800,
@@ -21764,11 +21764,11 @@
       2
     ],
     "script": {
+      "HideInAnimNode": "en_body",
+      "cameraActionId": 556,
       "assumedEffectId": [
         6007001
-      ],
-      "HideInAnimNode": "en_body",
-      "cameraActionId": 556
+      ]
     },
     "id": 600700,
     "baseSvtId": 600700,
@@ -29087,9 +29087,13 @@
       2
     ],
     "script": {
-      "cameraActionId": 287,
       "SkillRankUp": "[[2476450],[2550,2477450],[133550]]",
-      "supportLimitCountToDispLimitCount": 1,
+      "cameraActionId": 287,
+      "lvLimitUpCondMaterial": [
+        90,
+        3001009,
+        1
+      ],
       "costumeCondInMaxLimitCount": [
         17,
         4000529,
@@ -29101,11 +29105,7 @@
         3000124,
         3
       ],
-      "lvLimitUpCondMaterial": [
-        90,
-        3001009,
-        1
-      ]
+      "supportLimitCountToDispLimitCount": 1
     },
     "id": 800100,
     "baseSvtId": 800100,
@@ -29168,9 +29168,13 @@
       2
     ],
     "script": {
-      "cameraActionId": 287,
       "SkillRankUp": "[[2476450],[2550,2477450],[133550]]",
-      "supportLimitCountToDispLimitCount": 1,
+      "cameraActionId": 287,
+      "lvLimitUpCondMaterial": [
+        90,
+        3001009,
+        1
+      ],
       "costumeCondInMaxLimitCount": [
         17,
         4000529,
@@ -29182,11 +29186,7 @@
         3000124,
         3
       ],
-      "lvLimitUpCondMaterial": [
-        90,
-        3001009,
-        1
-      ]
+      "supportLimitCountToDispLimitCount": 1
     },
     "id": 800101,
     "baseSvtId": 800101,
@@ -29249,9 +29249,13 @@
       2
     ],
     "script": {
-      "cameraActionId": 287,
       "SkillRankUp": "[[2476450],[2550,2477450],[133550]]",
-      "supportLimitCountToDispLimitCount": 1,
+      "cameraActionId": 287,
+      "lvLimitUpCondMaterial": [
+        90,
+        3001009,
+        1
+      ],
       "costumeCondInMaxLimitCount": [
         17,
         4000529,
@@ -29263,11 +29267,7 @@
         3000124,
         3
       ],
-      "lvLimitUpCondMaterial": [
-        90,
-        3001009,
-        1
-      ]
+      "supportLimitCountToDispLimitCount": 1
     },
     "id": 800102,
     "baseSvtId": 800102,
@@ -31564,8 +31564,8 @@
       2
     ],
     "script": {
-      "battleHeight": 6000,
       "HideInAnimNode": "en_body",
+      "battleHeight": 6000,
       "cameraActionId": 330
     },
     "id": 1000900,
@@ -31713,8 +31713,8 @@
       2
     ],
     "script": {
-      "HideInAnimNode": "en_Head",
       "svtBuffTurnExtend": 1,
+      "HideInAnimNode": "en_Head",
       "cameraActionId": 479
     },
     "id": 1001100,
@@ -32405,10 +32405,10 @@
       2
     ],
     "script": {
-      "cameraActionId": 696,
       "assumedEffectId": [
         10020001
-      ]
+      ],
+      "cameraActionId": 696
     },
     "id": 1002000,
     "baseSvtId": 1002000,
@@ -32554,10 +32554,10 @@
       2
     ],
     "script": {
-      "cameraActionId": 697,
       "assumedEffectId": [
         10020002
-      ]
+      ],
+      "cameraActionId": 697
     },
     "id": 1002100,
     "baseSvtId": 1002100,
@@ -34296,12 +34296,12 @@
       2
     ],
     "script": {
+      "battleHeight": 10000,
       "cameraActionId": 1024,
       "voiceEffect": 1,
       "assumedEffectId": [
         4001031
-      ],
-      "battleHeight": 10000
+      ]
     },
     "id": 1102300,
     "baseSvtId": 1102300,
@@ -34850,15 +34850,11 @@
       2
     ],
     "script": {
-      "HideInAnimNode": "en_body",
       "tdSeqUnitCond": [
         40153902,
         40153901
       ],
-      "assumedEffectId": [
-        23006001
-      ],
-      "cameraActionId": 611,
+      "HideInAnimNode": "en_body",
       "battleVoiceSet": {
         "ids": [
           1,
@@ -34868,7 +34864,11 @@
           50,
           50
         ]
-      }
+      },
+      "cameraActionId": 611,
+      "assumedEffectId": [
+        23006001
+      ]
     },
     "id": 2300600,
     "baseSvtId": 2300600,
@@ -35279,9 +35279,9 @@
       2
     ],
     "script": {
+      "battleHeight": 10000,
       "cameraActionId": 1026,
-      "voiceEffect": 1,
-      "battleHeight": 10000
+      "voiceEffect": 1
     },
     "id": 2301200,
     "baseSvtId": 2301200,
@@ -36411,10 +36411,10 @@
       2
     ],
     "script": {
-      "cameraActionId": 601,
       "assumedEffectId": [
         25014001
-      ]
+      ],
+      "cameraActionId": 601
     },
     "id": 2501400,
     "baseSvtId": 2501400,
@@ -36481,10 +36481,10 @@
       2
     ],
     "script": {
-      "cameraActionId": 602,
       "assumedEffectId": [
         25014001
-      ]
+      ],
+      "cameraActionId": 602
     },
     "id": 2501500,
     "baseSvtId": 2501500,
@@ -38063,8 +38063,8 @@
     ],
     "script": {
       "HideInAnimNode": "en_body",
-      "supportLimitCountToDispLimitCount": 1,
-      "cameraActionId": 665
+      "cameraActionId": 665,
+      "supportLimitCountToDispLimitCount": 1
     },
     "id": 4000100,
     "baseSvtId": 4000100,
@@ -191434,8 +191434,8 @@
       2
     ],
     "script": {
-      "battleHeight": 6000,
       "HideInAnimNode": "en_Head",
+      "battleHeight": 6000,
       "cameraActionId": 330
     },
     "id": 9941810,
@@ -202064,8 +202064,8 @@
       3
     ],
     "script": {
-      "cameraActionId": 884,
-      "defaultDeadType": 5
+      "defaultDeadType": 5,
+      "cameraActionId": 884
     },
     "id": 9943680,
     "baseSvtId": 9943680,
@@ -202171,8 +202171,8 @@
       3
     ],
     "script": {
-      "cameraActionId": 886,
-      "defaultDeadType": 5
+      "defaultDeadType": 5,
+      "cameraActionId": 886
     },
     "id": 9943700,
     "baseSvtId": 9943700,
@@ -213319,13 +213319,13 @@
     ],
     "script": {
       "cameraActionId": 994,
-      "AddWeakCardWeights": [
-        0,
-        0
-      ],
       "AddWeakCardIds": [
         21,
         22
+      ],
+      "AddWeakCardWeights": [
+        0,
+        0
       ]
     },
     "id": 9945620,
@@ -215367,8 +215367,8 @@
       2
     ],
     "script": {
-      "cameraActionId": 2021,
-      "svtBuffTurnExtend": 1
+      "svtBuffTurnExtend": 1,
+      "cameraActionId": 2021
     },
     "id": 9945940,
     "baseSvtId": 9945940,
@@ -218368,10 +218368,10 @@
       2
     ],
     "script": {
-      "cameraActionId": 2076,
       "assumedEffectId": [
         4001020
-      ]
+      ],
+      "cameraActionId": 2076
     },
     "id": 9946430,
     "baseSvtId": 9946430,
@@ -220642,13 +220642,13 @@
     ],
     "script": {
       "cameraActionId": 2106,
-      "AddWeakCardWeights": [
-        0,
-        0
-      ],
       "AddWeakCardIds": [
         21,
         22
+      ],
+      "AddWeakCardWeights": [
+        0,
+        0
       ]
     },
     "id": 9946800,
@@ -225320,10 +225320,10 @@
       2
     ],
     "script": {
-      "cameraActionId": 2200,
       "assumedEffectId": [
         5056001
-      ]
+      ],
+      "cameraActionId": 2200
     },
     "id": 9947720,
     "baseSvtId": 9947720,
@@ -227479,9 +227479,9 @@
       3
     ],
     "script": {
+      "battleHeight": 380,
       "cameraActionId": 2218,
-      "defaultDeadType": 8,
-      "battleHeight": 380
+      "defaultDeadType": 8
     },
     "id": 9948080,
     "baseSvtId": 9948080,
@@ -227533,9 +227533,9 @@
       3
     ],
     "script": {
+      "battleHeight": 380,
       "cameraActionId": 2218,
-      "defaultDeadType": 8,
-      "battleHeight": 380
+      "defaultDeadType": 8
     },
     "id": 9948090,
     "baseSvtId": 9948090,
@@ -227587,9 +227587,9 @@
       3
     ],
     "script": {
+      "battleHeight": 380,
       "cameraActionId": 2218,
-      "defaultDeadType": 8,
-      "battleHeight": 380
+      "defaultDeadType": 8
     },
     "id": 9948100,
     "baseSvtId": 9948100,
@@ -227641,9 +227641,9 @@
       3
     ],
     "script": {
+      "battleHeight": 380,
       "cameraActionId": 2218,
-      "defaultDeadType": 8,
-      "battleHeight": 380
+      "defaultDeadType": 8
     },
     "id": 9948110,
     "baseSvtId": 9948110,
@@ -227697,9 +227697,9 @@
       3
     ],
     "script": {
+      "battleHeight": 3100,
       "cameraActionId": 2219,
-      "defaultDeadType": 8,
-      "battleHeight": 3100
+      "defaultDeadType": 8
     },
     "id": 9948120,
     "baseSvtId": 9948120,
@@ -227753,9 +227753,9 @@
       3
     ],
     "script": {
+      "battleHeight": 3100,
       "cameraActionId": 2219,
-      "defaultDeadType": 8,
-      "battleHeight": 3100
+      "defaultDeadType": 8
     },
     "id": 9948130,
     "baseSvtId": 9948130,
@@ -227809,9 +227809,9 @@
       3
     ],
     "script": {
+      "battleHeight": 3100,
       "cameraActionId": 2219,
-      "defaultDeadType": 8,
-      "battleHeight": 3100
+      "defaultDeadType": 8
     },
     "id": 9948140,
     "baseSvtId": 9948140,
@@ -227865,9 +227865,9 @@
       3
     ],
     "script": {
+      "battleHeight": 3100,
       "cameraActionId": 2219,
-      "defaultDeadType": 8,
-      "battleHeight": 3100
+      "defaultDeadType": 8
     },
     "id": 9948150,
     "baseSvtId": 9948150,
@@ -228081,11 +228081,11 @@
       2
     ],
     "script": {
+      "HideInAnimNode": "en_body",
+      "cameraActionId": 2222,
       "assumedEffectId": [
         6007001
-      ],
-      "HideInAnimNode": "en_body",
-      "cameraActionId": 2222
+      ]
     },
     "id": 9948180,
     "baseSvtId": 9948180,
