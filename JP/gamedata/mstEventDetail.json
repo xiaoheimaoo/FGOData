@@ -2384,9 +2384,9 @@
     "tutorialImageIds": [],
     "script": {
       "battleLineLoseResetQuestIds": "[94047813,94047815]",
-      "battleLineResetQuestIds": "[94047813,94047814,94047815,94047816]",
-      "battleLineWin": "5",
       "useDiceSpotId": "907601",
+      "battleLineWin": "5",
+      "battleLineResetQuestIds": "[94047813,94047814,94047815,94047816]",
       "battleLineContinueWin": "3"
     },
     "eventId": 80285,
@@ -2837,8 +2837,8 @@
   {
     "tutorialImageIds": [],
     "script": {
-      "ServantFatigueId": 3,
-      "FloorRewardPrefabName": "bit_floor_reward3"
+      "FloorRewardPrefabName": "bit_floor_reward3",
+      "ServantFatigueId": 3
     },
     "eventId": 80318,
     "flag": 70844432,
@@ -3815,8 +3815,8 @@
   {
     "tutorialImageIds": [],
     "script": {
-      "fortificationBasePoint": 1000,
-      "fortificationLvPoint": 10
+      "fortificationLvPoint": 10,
+      "fortificationBasePoint": 1000
     },
     "eventId": 80400,
     "flag": 281475058565266,
@@ -3866,11 +3866,11 @@
   {
     "tutorialImageIds": [],
     "script": {
+      "overwriteRewardCondCommonReleaseId": 10077701,
+      "overwriteShopMessageCommonReleaseId": 10077702,
+      "overwriteShopCondCommonReleaseId": 10077701,
       "overwriteRewardMessageId": "OVERWRITE_REWARD_MESSAGE",
       "overwriteRewardMessageCommonReleaseId": 10077702,
-      "overwriteRewardCondCommonReleaseId": 10077701,
-      "overwriteShopCondCommonReleaseId": 10077701,
-      "overwriteShopMessageCommonReleaseId": 10077702,
       "overwriteShopMessageId": "OVERWRITE_SHOP_MESSAGE"
     },
     "eventId": 80405,
@@ -4398,11 +4398,11 @@
   {
     "tutorialImageIds": [],
     "script": {
+      "overwriteRewardCondCommonReleaseId": 20090901,
+      "overwriteShopMessageCommonReleaseId": 20090902,
+      "overwriteShopCondCommonReleaseId": 20090901,
       "overwriteRewardMessageId": "OVERWRITE_REWARD_MESSAGE",
       "overwriteRewardMessageCommonReleaseId": 20090902,
-      "overwriteRewardCondCommonReleaseId": 20090901,
-      "overwriteShopCondCommonReleaseId": 20090901,
-      "overwriteShopMessageCommonReleaseId": 20090902,
       "overwriteShopMessageId": "OVERWRITE_SHOP_MESSAGE"
     },
     "eventId": 80455,
@@ -4931,11 +4931,11 @@
   {
     "tutorialImageIds": [],
     "script": {
+      "overwriteRewardCondCommonReleaseId": 20138501,
+      "overwriteShopMessageCommonReleaseId": 20138502,
+      "overwriteShopCondCommonReleaseId": 20138501,
       "overwriteRewardMessageId": "OVERWRITE_REWARD_MESSAGE",
       "overwriteRewardMessageCommonReleaseId": 20138502,
-      "overwriteRewardCondCommonReleaseId": 20138501,
-      "overwriteShopCondCommonReleaseId": 20138501,
-      "overwriteShopMessageCommonReleaseId": 20138502,
       "overwriteShopMessageId": "OVERWRITE_SHOP_MESSAGE"
     },
     "eventId": 80506,
@@ -5924,11 +5924,11 @@
   {
     "tutorialImageIds": [],
     "script": {
+      "overwriteRewardCondCommonReleaseId": 20152806,
+      "overwriteShopMessageCommonReleaseId": 20152807,
+      "overwriteShopCondCommonReleaseId": 20152806,
       "overwriteRewardMessageId": "OVERWRITE_REWARD_MESSAGE",
       "overwriteRewardMessageCommonReleaseId": 20152807,
-      "overwriteRewardCondCommonReleaseId": 20152806,
-      "overwriteShopCondCommonReleaseId": 20152806,
-      "overwriteShopMessageCommonReleaseId": 20152807,
       "overwriteShopMessageId": "OVERWRITE_SHOP_MESSAGE",
       "isEventFlowerGarden": 1
     },
@@ -5980,12 +5980,12 @@
   {
     "tutorialImageIds": [],
     "script": {
+      "overwriteRewardCondCommonReleaseId": 20153901,
+      "overwriteShopMessageCommonReleaseId": 20153902,
+      "overwriteShopCondCommonReleaseId": 20153901,
       "overwriteRewardMessageId": "OVERWRITE_REWARD_MESSAGE",
       "overwriteRewardMessageCommonReleaseId": 20153902,
-      "overwriteRewardCondCommonReleaseId": 20153901,
-      "overwriteShopCondCommonReleaseId": 20153901,
       "isEventItemLinkSvt": 1,
-      "overwriteShopMessageCommonReleaseId": 20153902,
       "overwriteShopMessageId": "OVERWRITE_SHOP_MESSAGE"
     },
     "eventId": 80603,
@@ -6111,10 +6111,10 @@
   {
     "tutorialImageIds": [],
     "script": {
+      "adjustHelpButtonPositionX": 210,
       "adjustPlayVoiceButtonPositionX": 148,
       "isEventJob": 1,
-      "jobQuestGroupCommonReleaseId": 20158017,
-      "adjustHelpButtonPositionX": 210
+      "jobQuestGroupCommonReleaseId": 20158017
     },
     "eventId": 80612,
     "flag": 77676690,
@@ -6132,10 +6132,10 @@
   {
     "tutorialImageIds": [],
     "script": {
+      "isDispCompleteMissionOnEventMap": 1,
       "isHideHelpBtnOnEventReward": [
         1
-      ],
-      "isDispCompleteMissionOnEventMap": 1
+      ]
     },
     "eventId": 80613,
     "flag": 67174562,

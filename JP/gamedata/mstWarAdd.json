@@ -3961,8 +3961,8 @@
   },
   {
     "script": {
-      "bgChangeEffectTime": 1000,
-      "bgChangeEffectType": 1
+      "bgChangeEffectType": 1,
+      "bgChangeEffectTime": 1000
     },
     "warId": 8200,
     "type": 4,
@@ -5007,19 +5007,6 @@
     "script": {},
     "warId": 8395,
     "type": 3,
-    "priority": 2,
-    "overwriteId": 80627,
-    "overwriteStr": "",
-    "condType": 211,
-    "targetId": 71752,
-    "value": 0,
-    "startedAt": 1796547600,
-    "endedAt": 1893423600
-  },
-  {
-    "script": {},
-    "warId": 8395,
-    "type": 3,
     "priority": 3,
     "overwriteId": 80533,
     "overwriteStr": "",
@@ -5209,6 +5196,19 @@
     "targetId": 71678,
     "value": 0,
     "startedAt": 1780045200,
+    "endedAt": 1893423600
+  },
+  {
+    "script": {},
+    "warId": 8395,
+    "type": 3,
+    "priority": 19,
+    "overwriteId": 80628,
+    "overwriteStr": "",
+    "condType": 211,
+    "targetId": 71753,
+    "value": 0,
+    "startedAt": 1796893200,
     "endedAt": 1893423600
   },
   {
@@ -5573,6 +5573,19 @@
     "targetId": 71752,
     "value": 0,
     "startedAt": 1796547600,
+    "endedAt": 1893423600
+  },
+  {
+    "script": {},
+    "warId": 8395,
+    "type": 22,
+    "priority": 25,
+    "overwriteId": 10000,
+    "overwriteStr": "",
+    "condType": 211,
+    "targetId": 71753,
+    "value": 0,
+    "startedAt": 1796893200,
     "endedAt": 1893423600
   },
   {
