@@ -11048,6 +11048,22 @@
       4007
     ],
     "script": {},
+    "id": 935,
+    "seqId": 9945730,
+    "name": "Magnus Ignis",
+    "ruby": "-",
+    "rank": "None",
+    "maxLv": 5,
+    "typeText": "",
+    "attackAttri": 1,
+    "effectFlag": 0
+  },
+  {
+    "individuality": [
+      3002,
+      4007
+    ],
+    "script": {},
     "id": 937,
     "seqId": 9945550,
     "name": "Atomic Decay Cannon",
@@ -11201,6 +11217,22 @@
     "id": 954,
     "seqId": 9945680,
     "name": "Daedalic Impact",
+    "ruby": "-",
+    "rank": "None",
+    "maxLv": 5,
+    "typeText": "",
+    "attackAttri": 1,
+    "effectFlag": 0
+  },
+  {
+    "individuality": [
+      3002,
+      4007
+    ],
+    "script": {},
+    "id": 956,
+    "seqId": 9945731,
+    "name": "Delayed Light",
     "ruby": "-",
     "rank": "None",
     "maxLv": 5,
@@ -14348,52 +14380,19 @@
       4101
     ],
     "script": {
-      "randomSeqIds_1": [
-        204710,
-        204711,
-        204712
-      ],
-      "randomSeqIds": [
-        204700,
-        204701
-      ],
-      "randomSeqIds_3": [
-        204720,
-        204721,
-        204722,
-        204723
-      ],
-      "groupSeqIDs": [
-        204720,
-        204720,
-        204720,
-        204720
-      ],
-      "randomWeights_3": [
-        25,
-        25,
-        25,
-        25
-      ],
       "randomWeights_1": [
         34,
         33,
         33
       ],
-      "randomSeqIds_2": [
-        204710,
-        204711,
-        204712
+      "randomWeights_2": [
+        34,
+        33,
+        33
       ],
       "randomWeights": [
         66,
         34
-      ],
-      "randomWeights_4": [
-        25,
-        25,
-        25,
-        25
       ],
       "randomSeqIds_4": [
         204720,
@@ -14401,10 +14400,63 @@
         204722,
         204723
       ],
-      "randomWeights_2": [
-        34,
-        33,
-        33
+      "randomSeqIds": [
+        204700,
+        204701
+      ],
+      "randomSeqIds_2": [
+        204710,
+        204711,
+        204712
+      ],
+      "randomSeqIds_1": [
+        204710,
+        204711,
+        204712
+      ],
+      "groupSeqIDs": [
+        204700,
+        204700
+      ],
+      "randomSeqIds_3": [
+        204720,
+        204721,
+        204722,
+        204723
+      ],
+      "randomWeights_3": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "groupSeqIDs_4": [
+        204720,
+        204720,
+        204720,
+        204720
+      ],
+      "groupSeqIDs_1": [
+        204710,
+        204710,
+        204710
+      ],
+      "groupSeqIDs_3": [
+        204720,
+        204720,
+        204720,
+        204720
+      ],
+      "groupSeqIDs_2": [
+        204710,
+        204710,
+        204710
+      ],
+      "randomWeights_4": [
+        25,
+        25,
+        25,
+        25
       ]
     },
     "id": 204701,
@@ -22924,6 +22976,49 @@
   {
     "individuality": [
       3002,
+      4003,
+      4007,
+      4101
+    ],
+    "script": {
+      "limitSeqId_1": 705010,
+      "limitSeqId_3": 705020,
+      "limitSeqId_4": 705020,
+      "limitSeqId_2": 705010
+    },
+    "id": 705001,
+    "seqId": 705000,
+    "name": "Pohjantähti Levikki",
+    "ruby": " ",
+    "rank": "B",
+    "maxLv": 5,
+    "typeText": "Anti-Army",
+    "attackAttri": 1,
+    "effectFlag": 1
+  },
+  {
+    "individuality": [
+      3002,
+      4003,
+      4007,
+      4101
+    ],
+    "script": {
+      "npNameFileSuffix": "705098"
+    },
+    "id": 705098,
+    "seqId": 705000,
+    "name": "???",
+    "ruby": " ",
+    "rank": "？",
+    "maxLv": 5,
+    "typeText": "Unknown",
+    "attackAttri": 1,
+    "effectFlag": 1
+  },
+  {
+    "individuality": [
+      3002,
       4001,
       4007
     ],
@@ -25227,6 +25322,11 @@
       4101
     ],
     "script": {
+      "groupSeqIDs_12": [
+        2300240,
+        2300240,
+        2300240
+      ],
       "randomSeqIds_11": [
         2300230,
         2300231,
@@ -25247,20 +25347,25 @@
         33,
         33
       ],
+      "randomSeqIds_4": [
+        2300220,
+        2300221,
+        2300222
+      ],
       "randomSeqIds_12": [
         2300240,
         2300241,
         2300242
       ],
+      "randomSeqIds": [
+        2300200,
+        2300201,
+        2300202
+      ],
       "randomSeqIds_2": [
         2300210,
         2300211,
         2300212
-      ],
-      "randomWeights_3": [
-        34,
-        33,
-        33
       ],
       "randomWeights_11": [
         34,
@@ -25273,29 +25378,49 @@
         2300212
       ],
       "groupSeqIDs": [
-        2300240,
-        2300240,
-        2300240
+        2300200,
+        2300200,
+        2300200
       ],
       "randomSeqIds_3": [
         2300220,
         2300221,
         2300222
       ],
-      "randomSeqIds_4": [
+      "groupSeqIDs_11": [
+        2300230,
+        2300230,
+        2300230
+      ],
+      "randomWeights_3": [
+        34,
+        33,
+        33
+      ],
+      "groupSeqIDs_4": [
         2300220,
-        2300221,
-        2300222
+        2300220,
+        2300220
       ],
       "randomWeights_12": [
         34,
         33,
         33
       ],
-      "randomSeqIds": [
-        2300200,
-        2300201,
-        2300202
+      "groupSeqIDs_1": [
+        2300210,
+        2300210,
+        2300210
+      ],
+      "groupSeqIDs_3": [
+        2300220,
+        2300220,
+        2300220
+      ],
+      "groupSeqIDs_2": [
+        2300210,
+        2300210,
+        2300210
       ],
       "randomWeights_4": [
         34,
@@ -27136,6 +27261,23 @@
     "typeText": "Anti-City/Chaos",
     "attackAttri": 1,
     "effectFlag": 1
+  },
+  {
+    "individuality": [
+      3002,
+      4001,
+      4007
+    ],
+    "script": {},
+    "id": 2800801,
+    "seqId": 2800800,
+    "name": "Grand Pas de Deux",
+    "ruby": " ",
+    "rank": "C",
+    "maxLv": 5,
+    "typeText": "Anti-Personnel",
+    "attackAttri": 1,
+    "effectFlag": 0
   },
   {
     "individuality": [
