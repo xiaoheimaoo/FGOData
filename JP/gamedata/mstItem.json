@@ -320,8 +320,8 @@
   {
     "individuality": [],
     "script": {
-      "maxNum": 9,
-      "questUseItemPriority": 80
+      "questUseItemPriority": 80,
+      "maxNum": 9
     },
     "eventId": 0,
     "eventGroupId": 0,
@@ -1207,9 +1207,9 @@
       10844
     ],
     "script": {
+      "battleAppearEffectId": 4001008,
       "battleGetEffectId": 4001009,
-      "battleAppearItemWait": 100,
-      "battleAppearEffectId": 4001008
+      "battleAppearItemWait": 100
     },
     "eventId": 0,
     "eventGroupId": 0,
@@ -11218,6 +11218,30 @@
     "maxNum": 0,
     "tradePickupTime": 86400,
     "skillList": [],
+    "id": 30650001,
+    "name": "サーヴァントコイン",
+    "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+    "imageId": 306500,
+    "bgImageId": 2,
+    "type": 29,
+    "unit": "",
+    "value": 306500,
+    "sellQp": -1,
+    "isSell": false,
+    "priority": 57,
+    "dropPriority": 1003,
+    "startedAt": 946652400,
+    "endedAt": 1910876400
+  },
+  {
+    "individuality": [],
+    "script": {},
+    "eventId": 0,
+    "eventGroupId": 0,
+    "isPresent": false,
+    "maxNum": 0,
+    "tradePickupTime": 86400,
+    "skillList": [],
     "id": 40010001,
     "name": "サーヴァントコイン",
     "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
@@ -13722,6 +13746,30 @@
     "type": 29,
     "unit": "",
     "value": 506000,
+    "sellQp": -1,
+    "isSell": false,
+    "priority": 57,
+    "dropPriority": 1003,
+    "startedAt": 946652400,
+    "endedAt": 1910876400
+  },
+  {
+    "individuality": [],
+    "script": {},
+    "eventId": 0,
+    "eventGroupId": 0,
+    "isPresent": false,
+    "maxNum": 0,
+    "tradePickupTime": 86400,
+    "skillList": [],
+    "id": 50610001,
+    "name": "サーヴァントコイン",
+    "detail": "【サーヴァント強化素材】\nサーヴァントの霊基のカケラ。",
+    "imageId": 506100,
+    "bgImageId": 2,
+    "type": 29,
+    "unit": "",
+    "value": 506100,
     "sellQp": -1,
     "isSell": false,
     "priority": 57,
@@ -20458,8 +20506,8 @@
       10138
     ],
     "script": {
-      "eventGroupId": 8005002,
-      "eventId": 80050
+      "eventId": 80050,
+      "eventGroupId": 8005002
     },
     "eventId": 80050,
     "eventGroupId": 8005002,
@@ -20487,8 +20535,8 @@
       10139
     ],
     "script": {
-      "eventGroupId": 8005001,
-      "eventId": 80050
+      "eventId": 80050,
+      "eventGroupId": 8005001
     },
     "eventId": 80050,
     "eventGroupId": 8005001,
@@ -24466,8 +24514,8 @@
       10283
     ],
     "script": {
-      "eventGroupId": 8010405,
-      "eventId": 80104
+      "eventId": 80104,
+      "eventGroupId": 8010405
     },
     "eventId": 80104,
     "eventGroupId": 8010405,
@@ -24495,8 +24543,8 @@
       10284
     ],
     "script": {
-      "eventGroupId": 8010404,
-      "eventId": 80104
+      "eventId": 80104,
+      "eventGroupId": 8010404
     },
     "eventId": 80104,
     "eventGroupId": 8010404,
@@ -25120,8 +25168,8 @@
       10312
     ],
     "script": {
-      "eventGroupId": 8011201,
-      "eventId": 80112
+      "eventId": 80112,
+      "eventGroupId": 8011201
     },
     "eventId": 80112,
     "eventGroupId": 8011201,
@@ -25149,8 +25197,8 @@
       10313
     ],
     "script": {
-      "eventGroupId": 8011202,
-      "eventId": 80112
+      "eventId": 80112,
+      "eventGroupId": 8011202
     },
     "eventId": 80112,
     "eventGroupId": 8011202,
@@ -25178,8 +25226,8 @@
       10314
     ],
     "script": {
-      "eventGroupId": 8011203,
-      "eventId": 80112
+      "eventId": 80112,
+      "eventGroupId": 8011203
     },
     "eventId": 80112,
     "eventGroupId": 8011203,
@@ -28559,8 +28607,8 @@
       10441
     ],
     "script": {
-      "eventGroupId": 8025101,
-      "eventId": 80251
+      "eventId": 80251,
+      "eventGroupId": 8025101
     },
     "eventId": 80251,
     "eventGroupId": 8025101,
@@ -28588,8 +28636,8 @@
       10442
     ],
     "script": {
-      "eventGroupId": 8025102,
-      "eventId": 80251
+      "eventId": 80251,
+      "eventGroupId": 8025102
     },
     "eventId": 80251,
     "eventGroupId": 8025102,
@@ -28617,8 +28665,8 @@
       10443
     ],
     "script": {
-      "eventGroupId": 8025103,
-      "eventId": 80251
+      "eventId": 80251,
+      "eventGroupId": 8025103
     },
     "eventId": 80251,
     "eventGroupId": 8025103,
@@ -30772,8 +30820,8 @@
       10523
     ],
     "script": {
-      "event_item_board_description": "1~6の目が出るごく普通のダイス。",
-      "diceType": 1
+      "diceType": 1,
+      "event_item_board_description": "1~6の目が出るごく普通のダイス。"
     },
     "eventId": 0,
     "eventGroupId": 0,
@@ -30801,8 +30849,8 @@
       10524
     ],
     "script": {
-      "event_item_board_description": "1、2、3の目しか出ない特殊なダイス。",
-      "diceType": 2
+      "diceType": 2,
+      "event_item_board_description": "1、2、3の目しか出ない特殊なダイス。"
     },
     "eventId": 0,
     "eventGroupId": 0,
@@ -30830,8 +30878,8 @@
       10525
     ],
     "script": {
-      "event_item_board_description": "4、5、6の目しか出ない特殊なダイス。",
-      "diceType": 3
+      "diceType": 3,
+      "event_item_board_description": "4、5、6の目しか出ない特殊なダイス。"
     },
     "eventId": 0,
     "eventGroupId": 0,
@@ -30859,8 +30907,8 @@
       10526
     ],
     "script": {
-      "event_item_board_description": "1の目しか出ない貴重なダイス。",
-      "diceType": 4
+      "diceType": 4,
+      "event_item_board_description": "1の目しか出ない貴重なダイス。"
     },
     "eventId": 0,
     "eventGroupId": 0,
@@ -30888,8 +30936,8 @@
       10527
     ],
     "script": {
-      "event_item_board_description": "2の目しか出ない貴重なダイス。",
-      "diceType": 5
+      "diceType": 5,
+      "event_item_board_description": "2の目しか出ない貴重なダイス。"
     },
     "eventId": 0,
     "eventGroupId": 0,
@@ -30917,8 +30965,8 @@
       10528
     ],
     "script": {
-      "event_item_board_description": "3の目しか出ない貴重なダイス。",
-      "diceType": 6
+      "diceType": 6,
+      "event_item_board_description": "3の目しか出ない貴重なダイス。"
     },
     "eventId": 0,
     "eventGroupId": 0,
@@ -34922,8 +34970,8 @@
       10635
     ],
     "script": {
-      "eventGroupId": 8031901,
-      "eventId": 80319
+      "eventId": 80319,
+      "eventGroupId": 8031901
     },
     "eventId": 80319,
     "eventGroupId": 8031901,
@@ -34951,8 +34999,8 @@
       10636
     ],
     "script": {
-      "eventGroupId": 8031903,
-      "eventId": 80319
+      "eventId": 80319,
+      "eventGroupId": 8031903
     },
     "eventId": 80319,
     "eventGroupId": 8031903,
@@ -34980,8 +35028,8 @@
       10637
     ],
     "script": {
-      "eventGroupId": 8031902,
-      "eventId": 80319
+      "eventId": 80319,
+      "eventGroupId": 8031902
     },
     "eventId": 80319,
     "eventGroupId": 8031902,
@@ -35449,8 +35497,8 @@
       10654
     ],
     "script": {
-      "eventGroupId": 0,
-      "eventId": 80331
+      "eventId": 80331,
+      "eventGroupId": 0
     },
     "eventId": 80331,
     "eventGroupId": 0,
@@ -36256,8 +36304,8 @@
       10684
     ],
     "script": {
-      "eventGroupId": 8034301,
-      "eventId": 80343
+      "eventId": 80343,
+      "eventGroupId": 8034301
     },
     "eventId": 80343,
     "eventGroupId": 8034301,
@@ -36285,8 +36333,8 @@
       10685
     ],
     "script": {
-      "eventGroupId": 8034302,
-      "eventId": 80343
+      "eventId": 80343,
+      "eventGroupId": 8034302
     },
     "eventId": 80343,
     "eventGroupId": 8034302,
@@ -36314,8 +36362,8 @@
       10686
     ],
     "script": {
-      "eventGroupId": 8034303,
-      "eventId": 80343
+      "eventId": 80343,
+      "eventGroupId": 8034303
     },
     "eventId": 80343,
     "eventGroupId": 8034303,
@@ -41519,8 +41567,8 @@
       10852
     ],
     "script": {
-      "eventGroupId": 0,
-      "eventId": 80474
+      "eventId": 80474,
+      "eventGroupId": 0
     },
     "eventId": 80474,
     "eventGroupId": 0,
@@ -42430,8 +42478,8 @@
       10885
     ],
     "script": {
-      "eventGroupId": 8048501,
-      "eventId": 80485
+      "eventId": 80485,
+      "eventGroupId": 8048501
     },
     "eventId": 80485,
     "eventGroupId": 8048501,
@@ -42459,8 +42507,8 @@
       10886
     ],
     "script": {
-      "eventGroupId": 8048502,
-      "eventId": 80485
+      "eventId": 80485,
+      "eventGroupId": 8048502
     },
     "eventId": 80485,
     "eventGroupId": 8048502,
@@ -42868,8 +42916,8 @@
       10902
     ],
     "script": {
-      "tradePickupTime": 86400,
-      "eventId": 80494
+      "eventId": 80494,
+      "tradePickupTime": 86400
     },
     "eventId": 80494,
     "eventGroupId": 0,
@@ -44135,8 +44183,8 @@
       10919
     ],
     "script": {
-      "eventGroupId": 8051101,
-      "eventId": 80511
+      "eventId": 80511,
+      "eventGroupId": 8051101
     },
     "eventId": 80511,
     "eventGroupId": 8051101,
@@ -44164,8 +44212,8 @@
       10920
     ],
     "script": {
-      "eventGroupId": 8051102,
-      "eventId": 80511
+      "eventId": 80511,
+      "eventGroupId": 8051102
     },
     "eventId": 80511,
     "eventGroupId": 8051102,
@@ -44193,8 +44241,8 @@
       10921
     ],
     "script": {
-      "eventGroupId": 8051103,
-      "eventId": 80511
+      "eventId": 80511,
+      "eventGroupId": 8051103
     },
     "eventId": 80511,
     "eventGroupId": 8051103,
@@ -44512,8 +44560,8 @@
       10931
     ],
     "script": {
-      "eventGroupId": 8051801,
-      "eventId": 80518
+      "eventId": 80518,
+      "eventGroupId": 8051801
     },
     "eventId": 80518,
     "eventGroupId": 8051801,
@@ -45712,8 +45760,8 @@
     ],
     "script": {
       "eventGroupId": 0,
-      "playEffect": 1,
-      "eventId": 80558
+      "eventId": 80558,
+      "playEffect": 1
     },
     "eventId": 80558,
     "eventGroupId": 0,
@@ -46535,13 +46583,13 @@
       10976
     ],
     "script": {
+      "effectId": 1,
+      "anotherPayName": "母なるロックオン",
       "skillList": [
         940429,
         940430,
         940431
-      ],
-      "effectId": 1,
-      "anotherPayName": "母なるロックオン"
+      ]
     },
     "eventId": 0,
     "eventGroupId": 0,
@@ -48291,6 +48339,190 @@
     "dropPriority": 9008,
     "startedAt": 1793458800,
     "endedAt": 1798729199
+  },
+  {
+    "individuality": [
+      11022
+    ],
+    "script": {},
+    "eventId": 0,
+    "eventGroupId": 0,
+    "isPresent": false,
+    "maxNum": 0,
+    "tradePickupTime": 86400,
+    "skillList": [],
+    "id": 94165401,
+    "name": "ノワールキャンドル",
+    "detail": "【イベント収集アイテム】\n『清麗の夜は仄かな淡雪のようで』\nで手に入れた、漆黒のキャンドル。\n青白い炎が宵闇を静かに照らす。",
+    "imageId": 94165401,
+    "bgImageId": 1,
+    "type": 15,
+    "unit": "",
+    "value": 0,
+    "sellQp": -1,
+    "isSell": false,
+    "priority": 94165401,
+    "dropPriority": 2001,
+    "startedAt": 1797498000,
+    "endedAt": 1799294399
+  },
+  {
+    "individuality": [
+      11023
+    ],
+    "script": {},
+    "eventId": 0,
+    "eventGroupId": 0,
+    "isPresent": false,
+    "maxNum": 0,
+    "tradePickupTime": 86400,
+    "skillList": [],
+    "id": 94165402,
+    "name": "シェイドクッキー",
+    "detail": "【イベント収集アイテム】\n『清麗の夜は仄かな淡雪のようで』\nで手に入れた、白黒のクッキー。\n切り絵の影のような模様が美しい。",
+    "imageId": 94165402,
+    "bgImageId": 2,
+    "type": 15,
+    "unit": "",
+    "value": 0,
+    "sellQp": -1,
+    "isSell": false,
+    "priority": 94165402,
+    "dropPriority": 2002,
+    "startedAt": 1797498000,
+    "endedAt": 1799294399
+  },
+  {
+    "individuality": [
+      11024
+    ],
+    "script": {},
+    "eventId": 0,
+    "eventGroupId": 0,
+    "isPresent": false,
+    "maxNum": 0,
+    "tradePickupTime": 86400,
+    "skillList": [],
+    "id": 94165403,
+    "name": "ゴシックベル",
+    "detail": "【イベント収集アイテム】\n『清麗の夜は仄かな淡雪のようで』\nで手に入れた、暗黒のベル。\n闇夜に重厚な音色を響かせる。",
+    "imageId": 94165403,
+    "bgImageId": 3,
+    "type": 15,
+    "unit": "",
+    "value": 0,
+    "sellQp": -1,
+    "isSell": false,
+    "priority": 94165403,
+    "dropPriority": 2003,
+    "startedAt": 1797498000,
+    "endedAt": 1799294399
+  },
+  {
+    "individuality": [
+      11025
+    ],
+    "script": {},
+    "eventId": 0,
+    "eventGroupId": 0,
+    "isPresent": false,
+    "maxNum": 0,
+    "tradePickupTime": 86400,
+    "skillList": [],
+    "id": 94165404,
+    "name": "ステンドケーキ",
+    "detail": "【イベント収集アイテム】\n『清麗の夜は仄かな淡雪のようで』\nで手に入れた、チョコケーキ。\nステンドグラスのように\n散りばめられた飴細工が煌めいている。",
+    "imageId": 94165404,
+    "bgImageId": 3,
+    "type": 15,
+    "unit": "",
+    "value": 0,
+    "sellQp": -1,
+    "isSell": false,
+    "priority": 94165404,
+    "dropPriority": 2004,
+    "startedAt": 1797498000,
+    "endedAt": 1799294399
+  },
+  {
+    "individuality": [
+      11026
+    ],
+    "script": {},
+    "eventId": 0,
+    "eventGroupId": 0,
+    "isPresent": false,
+    "maxNum": 0,
+    "tradePickupTime": 86400,
+    "skillList": [],
+    "id": 94165405,
+    "name": "わるい子くつした",
+    "detail": "【イベント収集アイテム】\n『清麗の夜は仄かな淡雪のようで』\nで手に入れた、黒いくつした。",
+    "imageId": 94165405,
+    "bgImageId": 3,
+    "type": 15,
+    "unit": "",
+    "value": 0,
+    "sellQp": -1,
+    "isSell": false,
+    "priority": 94165405,
+    "dropPriority": 2005,
+    "startedAt": 1797498000,
+    "endedAt": 1799294399
+  },
+  {
+    "individuality": [
+      11027
+    ],
+    "script": {
+      "overwritePresentboxDetail": "混沌の爪、封魔のランプ、暁光炉心、枯淡勾玉、ユニバーサルキューブの中から一つと交換ができます。"
+    },
+    "eventId": 0,
+    "eventGroupId": 0,
+    "isPresent": false,
+    "maxNum": 0,
+    "tradePickupTime": 86400,
+    "skillList": [],
+    "id": 94165406,
+    "name": "クリスマス2026交換券",
+    "detail": "【イベント交換アイテム】\n『清麗の夜は仄かな淡雪のようで』\nで手に入れた、特別な交換券。",
+    "imageId": 94165406,
+    "bgImageId": 3,
+    "type": 24,
+    "unit": "",
+    "value": 0,
+    "sellQp": -1,
+    "isSell": false,
+    "priority": 94165406,
+    "dropPriority": 9001,
+    "startedAt": 1797498000,
+    "endedAt": 1799294399
+  },
+  {
+    "individuality": [
+      11028
+    ],
+    "script": {},
+    "eventId": 0,
+    "eventGroupId": 0,
+    "isPresent": false,
+    "maxNum": 0,
+    "tradePickupTime": 86400,
+    "skillList": [],
+    "id": 94165407,
+    "name": "無垢のペンダント",
+    "detail": "【霊基再臨素材】\n『清麗の夜は仄かな淡雪のようで』\nで手に入れた、\nカッコ良いペンダント。",
+    "imageId": 94165407,
+    "bgImageId": 3,
+    "type": 15,
+    "unit": "",
+    "value": 0,
+    "sellQp": -1,
+    "isSell": false,
+    "priority": 94165407,
+    "dropPriority": 2007,
+    "startedAt": 1797498000,
+    "endedAt": 1910876400
   },
   {
     "individuality": [],
