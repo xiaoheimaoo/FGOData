@@ -293,6 +293,7 @@
   },
   {
     "script": {
+      "overwriteGrandGraphImageLimitCount": 0,
       "overwriteClassImageId": [
         [
           40,
@@ -301,8 +302,7 @@
         [
           41
         ]
-      ],
-      "overwriteGrandGraphImageLimitCount": 0
+      ]
     },
     "svtId": 205500
   },
@@ -419,8 +419,8 @@
   },
   {
     "script": {
-      "svtProfileLimit": 2,
-      "overWriteServantShortName": "ビショーネ"
+      "overWriteServantShortName": "ビショーネ",
+      "svtProfileLimit": 2
     },
     "svtId": 305700
   },
@@ -667,19 +667,19 @@
   },
   {
     "script": {
-      "overwriteServantRecordRuby": "プレラーティ",
-      "overwriteServantRecordName": "プレラーティ",
-      "commonName": "プレラーティ",
       "overwriteProfileName": "フランソワ（フランチェスカ）・プレラーティ",
-      "overwriteServantCoinName": "プレラーティ"
+      "commonName": "プレラーティ",
+      "overwriteServantRecordName": "プレラーティ",
+      "overwriteServantCoinName": "プレラーティ",
+      "overwriteServantRecordRuby": "プレラーティ"
     },
     "svtId": 505600
   },
   {
     "script": {
-      "overwriteServantRecordName": "プレラーティ",
-      "commonName": "プレラーティ",
       "overwriteProfileName": "フランソワ（フランチェスカ）・プレラーティ",
+      "commonName": "プレラーティ",
+      "overwriteServantRecordName": "プレラーティ",
       "overwriteServantRecordRuby": "プレラーティ"
     },
     "svtId": 505700
@@ -1202,16 +1202,16 @@
   {
     "script": {
       "overwriteGrandGraphImageLimitCount": 0,
-      "addIdentifyText": "男性",
-      "presentDialogMessageId": 2301200
+      "presentDialogMessageId": 2301200,
+      "addIdentifyText": "男性"
     },
     "svtId": 2300700
   },
   {
     "script": {
       "overwriteGrandGraphImageLimitCount": 0,
-      "addIdentifyText": "女性",
-      "presentDialogMessageId": 2301201
+      "presentDialogMessageId": 2301201,
+      "addIdentifyText": "女性"
     },
     "svtId": 2300800
   },
@@ -1330,8 +1330,8 @@
   },
   {
     "script": {
-      "overwriteGrandGraphImage": "[[3,3,10151706],[4,4,10151706]]",
-      "overwriteGrandGraphImageLimitCount": 1
+      "overwriteGrandGraphImageLimitCount": 1,
+      "overwriteGrandGraphImage": "[[3,3,10151706],[4,4,10151706]]"
     },
     "svtId": 4000100
   },
