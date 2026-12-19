@@ -1,7 +1,6 @@
 [
   {
     "script": {
-      "maxLimit": 12,
       "maxChange": [
         {
           "individuality": [
@@ -10,6 +9,8 @@
           "value": 8
         }
       ],
+      "maxLimit": 12,
+      "defaultMax": 4,
       "priorityDisplayRules": [
         {
           "type": "SKILL_DIALOG",
@@ -28,8 +29,7 @@
           ],
           "targetType": 1
         }
-      ],
-      "defaultMax": 4
+      ]
     },
     "id": 705300,
     "name": "まんぷくゲージ",
