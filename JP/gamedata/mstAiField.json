@@ -14342,8 +14342,8 @@
       0
     ],
     "script": {
-      "fieldHp": 100000,
-      "fieldHpUiId": 312
+      "fieldHpUiId": 312,
+      "fieldHp": 100000
     },
     "id": 305970,
     "idx": 1,
@@ -18947,8 +18947,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 306990,
     "idx": 1,
@@ -19425,9 +19425,9 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
       "forcedSkillSpeed": 1,
-      "voicePlay": "ChrVoice_7102400:0_E140"
+      "voicePlay": "ChrVoice_7102400:0_E140",
+      "includeUnsubState": 1
     },
     "id": 307020,
     "idx": 1,
@@ -19485,9 +19485,9 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
       "forcedSkillSpeed": 1,
-      "voicePlay": "ChrVoice_7102400:0_E150"
+      "voicePlay": "ChrVoice_7102400:0_E150",
+      "includeUnsubState": 1
     },
     "id": 307021,
     "idx": 1,
@@ -20645,8 +20645,8 @@
     ],
     "script": {
       "forcedSkillSpeed": 1,
-      "enemyMasterEffectType": 2,
-      "voicePlay": "ChrVoice_7100700:0_E200"
+      "voicePlay": "ChrVoice_7100700:0_E200",
+      "enemyMasterEffectType": 2
     },
     "id": 307525,
     "idx": 1,
@@ -20685,8 +20685,8 @@
     ],
     "script": {
       "forcedSkillSpeed": 1,
-      "enemyMasterEffectType": 2,
-      "voicePlay": "ChrVoice_7100700:0_E210"
+      "voicePlay": "ChrVoice_7100700:0_E210",
+      "enemyMasterEffectType": 2
     },
     "id": 307526,
     "idx": 1,
@@ -20725,8 +20725,8 @@
     ],
     "script": {
       "forcedSkillSpeed": 1,
-      "enemyMasterEffectType": 2,
-      "voicePlay": "ChrVoice_7100700:0_E220"
+      "voicePlay": "ChrVoice_7100700:0_E220",
+      "enemyMasterEffectType": 2
     },
     "id": 307527,
     "idx": 1,
@@ -21130,9 +21130,9 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
       "forcedSkillSpeed": 1,
-      "voicePlay": "ChrVoice_7100700:0_E180"
+      "voicePlay": "ChrVoice_7100700:0_E180",
+      "includeUnsubState": 1
     },
     "id": 307691,
     "idx": 1,
@@ -22309,8 +22309,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 307766,
     "idx": 1,
@@ -22350,8 +22350,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 307766,
     "idx": 3,
@@ -23158,8 +23158,8 @@
       400003
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 400320,
     "idx": 2,
@@ -25627,8 +25627,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 400732,
     "idx": 1,
@@ -25649,8 +25649,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 400732,
     "idx": 2,
@@ -122796,8 +122796,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94079302,
     "idx": 2,
@@ -122818,8 +122818,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94079302,
     "idx": 3,
@@ -136263,8 +136263,8 @@
       0
     ],
     "script": {
-      "fieldHp": 30000,
-      "fieldHpUiId": 80455
+      "fieldHpUiId": 80455,
+      "fieldHp": 30000
     },
     "id": 94090980,
     "idx": 1,
@@ -203777,6 +203777,40 @@
     "idx": 1,
     "actNum": -1,
     "timing": 2,
+    "priority": 1,
+    "probability": 100,
+    "cond": 0,
+    "aiActId": 1,
+    "infoText": ""
+  },
+  {
+    "vals": [],
+    "avals": [
+      94165436,
+      0
+    ],
+    "script": {},
+    "id": 94165435,
+    "idx": 1,
+    "actNum": -1,
+    "timing": 1,
+    "priority": 1,
+    "probability": 100,
+    "cond": 0,
+    "aiActId": 94165425,
+    "infoText": ""
+  },
+  {
+    "vals": [],
+    "avals": [
+      0,
+      0
+    ],
+    "script": {},
+    "id": 94165436,
+    "idx": 1,
+    "actNum": -1,
+    "timing": 1,
     "priority": 1,
     "probability": 100,
     "cond": 0,

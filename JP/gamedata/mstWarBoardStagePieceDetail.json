@@ -153,8 +153,8 @@
     "script": {
       "overwriteMoveCost": 20,
       "overwriteAttackCost": 15,
-      "overwriteRecoverDonotActCost": 20,
-      "overwriteBaseActionPoint": 50
+      "overwriteBaseActionPoint": 50,
+      "overwriteRecoverDonotActCost": 20
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 15,
@@ -186,8 +186,8 @@
     "script": {
       "overwriteMoveCost": 15,
       "overwriteAttackCost": 20,
-      "overwriteRecoverDonotActCost": 20,
-      "overwriteBaseActionPoint": 50
+      "overwriteBaseActionPoint": 50,
+      "overwriteRecoverDonotActCost": 20
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 20,
@@ -219,8 +219,8 @@
     "script": {
       "overwriteMoveCost": 25,
       "overwriteAttackCost": 30,
-      "overwriteRecoverDonotActCost": 30,
-      "overwriteBaseActionPoint": 50
+      "overwriteBaseActionPoint": 50,
+      "overwriteRecoverDonotActCost": 30
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 30,
@@ -237,8 +237,8 @@
     "script": {
       "overwriteMoveCost": 25,
       "overwriteAttackCost": 30,
-      "overwriteRecoverDonotActCost": 30,
-      "overwriteBaseActionPoint": 50
+      "overwriteBaseActionPoint": 50,
+      "overwriteRecoverDonotActCost": 30
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 30,
@@ -255,8 +255,8 @@
     "script": {
       "overwriteMoveCost": 20,
       "overwriteAttackCost": 15,
-      "overwriteRecoverDonotActCost": 20,
-      "overwriteBaseActionPoint": 50
+      "overwriteBaseActionPoint": 50,
+      "overwriteRecoverDonotActCost": 20
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 15,
@@ -273,8 +273,8 @@
     "script": {
       "overwriteMoveCost": 15,
       "overwriteAttackCost": 20,
-      "overwriteRecoverDonotActCost": 20,
-      "overwriteBaseActionPoint": 50
+      "overwriteBaseActionPoint": 50,
+      "overwriteRecoverDonotActCost": 20
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 20,
@@ -306,8 +306,8 @@
     "script": {
       "overwriteMoveCost": 20,
       "overwriteAttackCost": 20,
-      "overwriteRecoverDonotActCost": 20,
-      "overwriteBaseActionPoint": 60
+      "overwriteBaseActionPoint": 60,
+      "overwriteRecoverDonotActCost": 20
     },
     "overwriteBaseActionPoint": 60,
     "overwriteAttackCost": 20,
@@ -623,12 +623,12 @@
   },
   {
     "script": {
-      "overwriteRecoverDonotActCost": 40,
-      "overwriteBaseActionPoint": 50,
-      "overwriteWallAttackCost": 15,
-      "deadEffect": 1,
       "overwriteAttackCost": 20,
-      "overwriteMoveCost": 30
+      "deadEffect": 1,
+      "overwriteMoveCost": 30,
+      "overwriteWallAttackCost": 15,
+      "overwriteBaseActionPoint": 50,
+      "overwriteRecoverDonotActCost": 40
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 20,
@@ -718,13 +718,13 @@
   },
   {
     "script": {
-      "overwriteBaseActionPoint": 50,
-      "overwriteRecoverDonotActCost": 10,
-      "noMoveAfterAttack": 1,
-      "overwriteWallAttackCost": 15,
       "overwriteAttackCost": 20,
+      "noMoveAfterAttack": 1,
+      "overwriteMoveCost": 20,
+      "overwriteWallAttackCost": 15,
       "noMovedAfterDefend": 1,
-      "overwriteMoveCost": 20
+      "overwriteBaseActionPoint": 50,
+      "overwriteRecoverDonotActCost": 10
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 20,
@@ -740,10 +740,10 @@
   {
     "script": {
       "overwriteMoveCost": 15,
-      "overwriteAttackCost": 30,
       "overwriteRecoverDonotActCost": 30,
-      "overwriteWallAttackCost": 15,
-      "overwriteBaseActionPoint": 50
+      "overwriteAttackCost": 30,
+      "overwriteBaseActionPoint": 50,
+      "overwriteWallAttackCost": 15
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 30,
@@ -759,10 +759,10 @@
   {
     "script": {
       "overwriteMoveCost": 15,
-      "overwriteAttackCost": 30,
       "overwriteRecoverDonotActCost": 30,
-      "overwriteWallAttackCost": 15,
-      "overwriteBaseActionPoint": 50
+      "overwriteAttackCost": 30,
+      "overwriteBaseActionPoint": 50,
+      "overwriteWallAttackCost": 15
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 30,
@@ -1033,12 +1033,12 @@
   },
   {
     "script": {
-      "overwriteRecoverDonotActCost": 40,
-      "overwriteBaseActionPoint": 50,
-      "overwriteWallAttackCost": 15,
-      "deadEffect": 1,
       "overwriteAttackCost": 20,
-      "overwriteMoveCost": 30
+      "deadEffect": 1,
+      "overwriteMoveCost": 30,
+      "overwriteWallAttackCost": 15,
+      "overwriteBaseActionPoint": 50,
+      "overwriteRecoverDonotActCost": 40
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 20,
@@ -1083,13 +1083,13 @@
   },
   {
     "script": {
-      "overwriteBaseActionPoint": 50,
-      "overwriteRecoverDonotActCost": 10,
-      "noMoveAfterAttack": 1,
-      "overwriteWallAttackCost": 15,
       "overwriteAttackCost": 20,
+      "noMoveAfterAttack": 1,
+      "overwriteMoveCost": 20,
+      "overwriteWallAttackCost": 15,
       "noMovedAfterDefend": 1,
-      "overwriteMoveCost": 20
+      "overwriteBaseActionPoint": 50,
+      "overwriteRecoverDonotActCost": 10
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 20,
@@ -1105,10 +1105,10 @@
   {
     "script": {
       "overwriteMoveCost": 15,
-      "overwriteAttackCost": 30,
       "overwriteRecoverDonotActCost": 30,
-      "overwriteWallAttackCost": 15,
-      "overwriteBaseActionPoint": 50
+      "overwriteAttackCost": 30,
+      "overwriteBaseActionPoint": 50,
+      "overwriteWallAttackCost": 15
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 30,
@@ -1124,10 +1124,10 @@
   {
     "script": {
       "overwriteMoveCost": 15,
-      "overwriteAttackCost": 30,
       "overwriteRecoverDonotActCost": 30,
-      "overwriteWallAttackCost": 15,
-      "overwriteBaseActionPoint": 50
+      "overwriteAttackCost": 30,
+      "overwriteBaseActionPoint": 50,
+      "overwriteWallAttackCost": 15
     },
     "overwriteBaseActionPoint": 50,
     "overwriteAttackCost": 30,
