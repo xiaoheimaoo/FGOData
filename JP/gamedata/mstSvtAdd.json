@@ -293,7 +293,6 @@
   },
   {
     "script": {
-      "overwriteGrandGraphImageLimitCount": 0,
       "overwriteClassImageId": [
         [
           40,
@@ -302,7 +301,8 @@
         [
           41
         ]
-      ]
+      ],
+      "overwriteGrandGraphImageLimitCount": 0
     },
     "svtId": 205500
   },
@@ -419,8 +419,8 @@
   },
   {
     "script": {
-      "svtProfileLimit": 2,
-      "overWriteServantShortName": "ビショーネ"
+      "overWriteServantShortName": "ビショーネ",
+      "svtProfileLimit": 2
     },
     "svtId": 305700
   },
@@ -506,8 +506,8 @@
   },
   {
     "script": {
-      "presentDialogMessageId": 1,
-      "overwriteGrandGraphImageLimitCount": 0
+      "overwriteGrandGraphImageLimitCount": 0,
+      "presentDialogMessageId": 1
     },
     "svtId": 404200
   },
@@ -668,18 +668,18 @@
   {
     "script": {
       "overwriteProfileName": "フランソワ（フランチェスカ）・プレラーティ",
-      "overwriteServantRecordName": "プレラーティ",
-      "commonName": "プレラーティ",
       "overwriteServantRecordRuby": "プレラーティ",
-      "overwriteServantCoinName": "プレラーティ"
+      "overwriteServantRecordName": "プレラーティ",
+      "overwriteServantCoinName": "プレラーティ",
+      "commonName": "プレラーティ"
     },
     "svtId": 505600
   },
   {
     "script": {
       "overwriteProfileName": "フランソワ（フランチェスカ）・プレラーティ",
-      "overwriteServantRecordName": "プレラーティ",
       "overwriteServantRecordRuby": "プレラーティ",
+      "overwriteServantRecordName": "プレラーティ",
       "commonName": "プレラーティ"
     },
     "svtId": 505700
@@ -794,10 +794,10 @@
   },
   {
     "script": {
-      "overwriteGrandGraphImageLimitCount": 0,
       "additionExpandImage": [
         3
-      ]
+      ],
+      "overwriteGrandGraphImageLimitCount": 0
     },
     "svtId": 604700
   },
@@ -1201,17 +1201,17 @@
   },
   {
     "script": {
-      "overwriteGrandGraphImageLimitCount": 0,
+      "addIdentifyText": "男性",
       "presentDialogMessageId": 2301200,
-      "addIdentifyText": "男性"
+      "overwriteGrandGraphImageLimitCount": 0
     },
     "svtId": 2300700
   },
   {
     "script": {
-      "overwriteGrandGraphImageLimitCount": 0,
+      "addIdentifyText": "女性",
       "presentDialogMessageId": 2301201,
-      "addIdentifyText": "女性"
+      "overwriteGrandGraphImageLimitCount": 0
     },
     "svtId": 2300800
   },

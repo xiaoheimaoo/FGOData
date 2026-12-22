@@ -80729,8 +80729,8 @@
       1
     ],
     "script": {
-      "fixWeakCardId": 21,
-      "noCriticalOnAttack": 1
+      "noCriticalOnAttack": 1,
+      "fixWeakCardId": 21
     },
     "id": 94141914,
     "type": 2,
@@ -80742,8 +80742,8 @@
       1
     ],
     "script": {
-      "fixWeakCardId": 22,
-      "noCriticalOnAttack": 1
+      "noCriticalOnAttack": 1,
+      "fixWeakCardId": 22
     },
     "id": 94141915,
     "type": 2,
@@ -90252,8 +90252,8 @@
     "targetIndividuality": [],
     "skillVals": [],
     "script": {
-      "eachLoadOnPlayOrder": 1,
-      "battleScriptId": 94151200
+      "battleScriptId": 94151200,
+      "eachLoadOnPlayOrder": 1
     },
     "id": 94151200,
     "type": 50,
@@ -90263,8 +90263,8 @@
     "targetIndividuality": [],
     "skillVals": [],
     "script": {
-      "eachLoadOnPlayOrder": 1,
-      "battleScriptId": 94151201
+      "battleScriptId": 94151201,
+      "eachLoadOnPlayOrder": 1
     },
     "id": 94151201,
     "type": 50,
@@ -90274,8 +90274,8 @@
     "targetIndividuality": [],
     "skillVals": [],
     "script": {
-      "eachLoadOnPlayOrder": 1,
-      "battleScriptId": 94151202
+      "battleScriptId": 94151202,
+      "eachLoadOnPlayOrder": 1
     },
     "id": 94151202,
     "type": 50,
@@ -90362,8 +90362,8 @@
     "targetIndividuality": [],
     "skillVals": [],
     "script": {
-      "eachLoadOnPlayOrder": 1,
-      "battleScriptId": 94151203
+      "battleScriptId": 94151203,
+      "eachLoadOnPlayOrder": 1
     },
     "id": 94151212,
     "type": 50,
@@ -97662,17 +97662,15 @@
     "targetIndividuality": [],
     "skillVals": [],
     "script": {
-      "gimmickSkillRates": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        100
-      ],
       "gimmickObjName": "gimmick",
+      "gimmickStartVoices": [
+        "0_B310",
+        "0_B320",
+        "0_B330",
+        "0_B340",
+        "0_B350"
+      ],
+      "gimmickSvtId": 2300100,
       "gimmickReelIcons": [
         10,
         10,
@@ -97683,7 +97681,37 @@
         38,
         47
       ],
-      "gimmickSvtId": 2300100,
+      "gimmickFixedReelOrder": 1,
+      "gimmickAnimTypes": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "gimmickSkillIds": [
+        960651,
+        960651,
+        960657,
+        960683,
+        960683,
+        960684,
+        960684,
+        960694
+      ],
+      "gimmickSkillRates": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100
+      ],
       "gimmickResultVoices": [
         {
           "voice": [
@@ -97743,35 +97771,7 @@
             "0_B510"
           ]
         }
-      ],
-      "gimmickStartVoices": [
-        "0_B310",
-        "0_B320",
-        "0_B330",
-        "0_B340",
-        "0_B350"
-      ],
-      "gimmickAnimTypes": [
-        1,
-        1,
-        1,
-        2,
-        2,
-        2,
-        2,
-        2
-      ],
-      "gimmickSkillIds": [
-        960651,
-        960651,
-        960657,
-        960683,
-        960683,
-        960684,
-        960684,
-        960694
-      ],
-      "gimmickFixedReelOrder": 1
+      ]
     },
     "id": 94158065,
     "type": 76,
@@ -97792,17 +97792,11 @@
     "targetIndividuality": [],
     "skillVals": [],
     "script": {
-      "gimmickSkillRates": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
       "gimmickObjName": "gimmick",
+      "gimmickStartVoices": [
+        "0_B310"
+      ],
+      "gimmickSvtId": 2300100,
       "gimmickReelIcons": [
         50,
         8,
@@ -97813,52 +97807,7 @@
         46,
         70
       ],
-      "gimmickSvtId": 2300100,
-      "gimmickResultVoices": [
-        {
-          "voice": [
-            "0_B510"
-          ]
-        },
-        {
-          "voice": [
-            "0_B510"
-          ]
-        },
-        {
-          "voice": [
-            "0_B510"
-          ]
-        },
-        {
-          "voice": [
-            "0_B510"
-          ]
-        },
-        {
-          "voice": [
-            "0_B510"
-          ]
-        },
-        {
-          "voice": [
-            "0_B510"
-          ]
-        },
-        {
-          "voice": [
-            "0_B510"
-          ]
-        },
-        {
-          "voice": [
-            "0_B510"
-          ]
-        }
-      ],
-      "gimmickStartVoices": [
-        "0_B310"
-      ],
+      "gimmickFixedReelOrder": 1,
       "gimmickAnimTypes": [
         1,
         1,
@@ -97879,16 +97828,6 @@
         94158149,
         94158149
       ],
-      "gimmickFixedReelOrder": 1
-    },
-    "id": 94158069,
-    "type": 76,
-    "target": 1
-  },
-  {
-    "targetIndividuality": [],
-    "skillVals": [],
-    "script": {
       "gimmickSkillRates": [
         100,
         0,
@@ -97899,7 +97838,62 @@
         0,
         0
       ],
+      "gimmickResultVoices": [
+        {
+          "voice": [
+            "0_B510"
+          ]
+        },
+        {
+          "voice": [
+            "0_B510"
+          ]
+        },
+        {
+          "voice": [
+            "0_B510"
+          ]
+        },
+        {
+          "voice": [
+            "0_B510"
+          ]
+        },
+        {
+          "voice": [
+            "0_B510"
+          ]
+        },
+        {
+          "voice": [
+            "0_B510"
+          ]
+        },
+        {
+          "voice": [
+            "0_B510"
+          ]
+        },
+        {
+          "voice": [
+            "0_B510"
+          ]
+        }
+      ]
+    },
+    "id": 94158069,
+    "type": 76,
+    "target": 1
+  },
+  {
+    "targetIndividuality": [],
+    "skillVals": [],
+    "script": {
       "gimmickObjName": "gimmick",
+      "gimmickStartVoices": [
+        "0_B320"
+      ],
+      "gimmickSvtId": 2300100,
       "gimmickReelIcons": [
         50,
         8,
@@ -97910,52 +97904,7 @@
         46,
         70
       ],
-      "gimmickSvtId": 2300100,
-      "gimmickResultVoices": [
-        {
-          "voice": [
-            "0_B490"
-          ]
-        },
-        {
-          "voice": [
-            "0_B490"
-          ]
-        },
-        {
-          "voice": [
-            "0_B490"
-          ]
-        },
-        {
-          "voice": [
-            "0_B490"
-          ]
-        },
-        {
-          "voice": [
-            "0_B490"
-          ]
-        },
-        {
-          "voice": [
-            "0_B490"
-          ]
-        },
-        {
-          "voice": [
-            "0_B490"
-          ]
-        },
-        {
-          "voice": [
-            "0_B490"
-          ]
-        }
-      ],
-      "gimmickStartVoices": [
-        "0_B320"
-      ],
+      "gimmickFixedReelOrder": 1,
       "gimmickAnimTypes": [
         2,
         2,
@@ -97976,16 +97925,6 @@
         94158149,
         94158149
       ],
-      "gimmickFixedReelOrder": 1
-    },
-    "id": 94158070,
-    "type": 76,
-    "target": 1
-  },
-  {
-    "targetIndividuality": [],
-    "skillVals": [],
-    "script": {
       "gimmickSkillRates": [
         100,
         0,
@@ -97996,7 +97935,62 @@
         0,
         0
       ],
+      "gimmickResultVoices": [
+        {
+          "voice": [
+            "0_B490"
+          ]
+        },
+        {
+          "voice": [
+            "0_B490"
+          ]
+        },
+        {
+          "voice": [
+            "0_B490"
+          ]
+        },
+        {
+          "voice": [
+            "0_B490"
+          ]
+        },
+        {
+          "voice": [
+            "0_B490"
+          ]
+        },
+        {
+          "voice": [
+            "0_B490"
+          ]
+        },
+        {
+          "voice": [
+            "0_B490"
+          ]
+        },
+        {
+          "voice": [
+            "0_B490"
+          ]
+        }
+      ]
+    },
+    "id": 94158070,
+    "type": 76,
+    "target": 1
+  },
+  {
+    "targetIndividuality": [],
+    "skillVals": [],
+    "script": {
       "gimmickObjName": "gimmick",
+      "gimmickStartVoices": [
+        "0_B330"
+      ],
+      "gimmickSvtId": 2300100,
       "gimmickReelIcons": [
         50,
         8,
@@ -98007,52 +98001,7 @@
         46,
         70
       ],
-      "gimmickSvtId": 2300100,
-      "gimmickResultVoices": [
-        {
-          "voice": [
-            "0_B530"
-          ]
-        },
-        {
-          "voice": [
-            "0_B530"
-          ]
-        },
-        {
-          "voice": [
-            "0_B530"
-          ]
-        },
-        {
-          "voice": [
-            "0_B530"
-          ]
-        },
-        {
-          "voice": [
-            "0_B530"
-          ]
-        },
-        {
-          "voice": [
-            "0_B530"
-          ]
-        },
-        {
-          "voice": [
-            "0_B530"
-          ]
-        },
-        {
-          "voice": [
-            "0_B530"
-          ]
-        }
-      ],
-      "gimmickStartVoices": [
-        "0_B330"
-      ],
+      "gimmickFixedReelOrder": 1,
       "gimmickAnimTypes": [
         3,
         3,
@@ -98073,16 +98022,6 @@
         94158149,
         94158149
       ],
-      "gimmickFixedReelOrder": 1
-    },
-    "id": 94158071,
-    "type": 76,
-    "target": 1
-  },
-  {
-    "targetIndividuality": [],
-    "skillVals": [],
-    "script": {
       "gimmickSkillRates": [
         100,
         0,
@@ -98093,7 +98032,62 @@
         0,
         0
       ],
+      "gimmickResultVoices": [
+        {
+          "voice": [
+            "0_B530"
+          ]
+        },
+        {
+          "voice": [
+            "0_B530"
+          ]
+        },
+        {
+          "voice": [
+            "0_B530"
+          ]
+        },
+        {
+          "voice": [
+            "0_B530"
+          ]
+        },
+        {
+          "voice": [
+            "0_B530"
+          ]
+        },
+        {
+          "voice": [
+            "0_B530"
+          ]
+        },
+        {
+          "voice": [
+            "0_B530"
+          ]
+        },
+        {
+          "voice": [
+            "0_B530"
+          ]
+        }
+      ]
+    },
+    "id": 94158071,
+    "type": 76,
+    "target": 1
+  },
+  {
+    "targetIndividuality": [],
+    "skillVals": [],
+    "script": {
       "gimmickObjName": "gimmick",
+      "gimmickStartVoices": [
+        "0_B350"
+      ],
+      "gimmickSvtId": 2300100,
       "gimmickReelIcons": [
         8,
         8,
@@ -98104,7 +98098,37 @@
         8,
         8
       ],
-      "gimmickSvtId": 2300100,
+      "gimmickFixedReelOrder": 1,
+      "gimmickAnimTypes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "gimmickSkillIds": [
+        94158150,
+        94158150,
+        94158150,
+        94158150,
+        94158150,
+        94158150,
+        94158150,
+        94158150
+      ],
+      "gimmickSkillRates": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
       "gimmickResultVoices": [
         {
           "voice": [
@@ -98146,31 +98170,7 @@
             "0_B590"
           ]
         }
-      ],
-      "gimmickStartVoices": [
-        "0_B350"
-      ],
-      "gimmickAnimTypes": [
-        4,
-        4,
-        4,
-        4,
-        4,
-        4,
-        4,
-        4
-      ],
-      "gimmickSkillIds": [
-        94158150,
-        94158150,
-        94158150,
-        94158150,
-        94158150,
-        94158150,
-        94158150,
-        94158150
-      ],
-      "gimmickFixedReelOrder": 1
+      ]
     },
     "id": 94158072,
     "type": 76,
