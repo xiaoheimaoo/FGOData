@@ -534,9 +534,9 @@
   },
   {
     "script": {
+      "groupId": 2,
       "timing": 4,
-      "afterTransitionParam": "1040501",
-      "groupId": 2
+      "afterTransitionParam": "1040501"
     },
     "id": 34,
     "priority": 97,
@@ -554,9 +554,9 @@
   },
   {
     "script": {
+      "groupId": 2,
       "timing": 5,
-      "afterTransitionParam": "404",
-      "groupId": 2
+      "afterTransitionParam": "404"
     },
     "id": 35,
     "priority": 97,
@@ -855,9 +855,9 @@
   },
   {
     "script": {
-      "timing": 6,
       "warId": 8407,
-      "grandPVparentId": 51
+      "grandPVparentId": 51,
+      "timing": 6
     },
     "id": 51,
     "priority": 29,
@@ -928,8 +928,8 @@
   },
   {
     "script": {
-      "timing": 7,
-      "warId": 407
+      "warId": 407,
+      "timing": 7
     },
     "id": 55,
     "priority": 35,
@@ -1061,9 +1061,9 @@
   {
     "script": {
       "isGrand": 1,
-      "timing": 2,
+      "grandPVparentId": 61,
       "warId": 8413,
-      "grandPVparentId": 61
+      "timing": 2
     },
     "id": 62,
     "priority": 36,
