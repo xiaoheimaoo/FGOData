@@ -1,10 +1,10 @@
 [
   {
     "script": {
+      "type": "GoalNoFlag",
       "squareIndexes": [
         1
       ],
-      "type": "GoalNoFlag",
       "disp": 1
     },
     "id": 94087001,
@@ -32,11 +32,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         1
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087002,
@@ -110,11 +110,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         1
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087003,
@@ -179,11 +179,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         17
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087004,
@@ -232,13 +232,13 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         11,
         15,
         18
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087004,
@@ -317,11 +317,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         2
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087004,
@@ -428,11 +428,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         1
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087008,
@@ -500,11 +500,11 @@
       "actionType": [
         1
       ],
-      "groupId": 0,
+      "forceId": 1,
       "pieceIndex": [
         1
       ],
-      "forceId": 1
+      "groupId": 0
     },
     "id": 94087012,
     "idx": 1,
@@ -512,14 +512,14 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087006
-      ],
+      "forceId": 1,
       "pieceIndex": [
         1
       ],
-      "forceId": 1
+      "aiId": [
+        94087006
+      ],
+      "groupId": 0
     },
     "id": 94087012,
     "idx": 2,
@@ -535,11 +535,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         29
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087013,
@@ -588,11 +588,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         1
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087013,
@@ -747,14 +747,14 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        1
-      ],
+      "skillLv": 1,
+      "skillId": 94087028,
       "effectIds": [
         5
       ],
-      "skillLv": 1,
-      "skillId": 94087028
+      "pieceIndexes": [
+        1
+      ]
     },
     "id": 94087023,
     "idx": 2,
@@ -778,19 +778,19 @@
   },
   {
     "script": {
+      "noMoveLastPieceCamera": 1,
       "skillId": 94087029,
       "effectIds": [
         3
       ],
-      "noMoveLastPieceCamera": 1,
-      "skillLv": 1,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           1
         ]
-      ]
+      ],
+      "skillLv": 1
     },
     "id": 94087025,
     "idx": 2,
@@ -806,8 +806,8 @@
   },
   {
     "script": {
-      "easeType": "easeInOutSine",
       "zoom": 1.0,
+      "easeType": "easeInOutSine",
       "pieceIndex": [
         1,
         0,
@@ -884,19 +884,19 @@
   },
   {
     "script": {
+      "noMoveLastPieceCamera": 1,
       "skillId": 94087029,
       "effectIds": [
         3
       ],
-      "noMoveLastPieceCamera": 1,
-      "skillLv": 1,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           1
         ]
-      ]
+      ],
+      "skillLv": 1
     },
     "id": 94087029,
     "idx": 2,
@@ -912,8 +912,8 @@
   },
   {
     "script": {
-      "easeType": "easeInOutSine",
       "zoom": 1.0,
+      "easeType": "easeInOutSine",
       "pieceIndex": [
         1,
         0,
@@ -990,12 +990,12 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         21,
         22
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087033,
@@ -1046,11 +1046,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         12
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087033,
@@ -1059,10 +1059,10 @@
   },
   {
     "script": {
+      "type": "Goal",
       "squareIndexes": [
         12
       ],
-      "type": "Goal",
       "disp": 1
     },
     "id": 94087033,
@@ -1088,15 +1088,15 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        2,
-        3
-      ],
+      "skillLv": 1,
+      "skillId": 94087030,
       "effectIds": [
         3
       ],
-      "skillLv": 1,
-      "skillId": 94087030
+      "pieceIndexes": [
+        2,
+        3
+      ]
     },
     "id": 94087034,
     "idx": 1,
@@ -1176,12 +1176,12 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         21,
         22
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087047,
@@ -1232,11 +1232,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         12
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087047,
@@ -1245,10 +1245,10 @@
   },
   {
     "script": {
+      "type": "Goal",
       "squareIndexes": [
         12
       ],
-      "type": "Goal",
       "disp": 1
     },
     "id": 94087047,
@@ -1274,15 +1274,15 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        2,
-        9
-      ],
+      "skillLv": 1,
+      "skillId": 94087030,
       "effectIds": [
         3
       ],
-      "skillLv": 1,
-      "skillId": 94087030
+      "pieceIndexes": [
+        2,
+        9
+      ]
     },
     "id": 94087048,
     "idx": 1,
@@ -1363,7 +1363,6 @@
   {
     "script": {
       "zoom": 1.0,
-      "easeType": "easeInOutSine",
       "pieceIndex2": [
         1,
         0,
@@ -1374,6 +1373,7 @@
         0,
         1
       ],
+      "easeType": "easeInOutSine",
       "moveTime": 0.5
     },
     "id": 94087061,
@@ -1382,14 +1382,14 @@
   },
   {
     "script": {
+      "forceId": 1,
+      "type": "Target",
       "pieceIndexes": [
         1,
         2,
         3
       ],
       "groupId": 0,
-      "type": "Target",
-      "forceId": 1,
       "disp": 1
     },
     "id": 94087061,
@@ -1419,14 +1419,14 @@
       "effectIds": [
         2
       ],
-      "skillLv": 1,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           1
         ]
-      ]
+      ],
+      "skillLv": 1
     },
     "id": 94087062,
     "idx": 1,
@@ -1458,8 +1458,8 @@
   },
   {
     "script": {
-      "easeType": "easeInOutSine",
       "zoom": 1.0,
+      "easeType": "easeInOutSine",
       "pieceIndex": [
         1,
         0,
@@ -1564,14 +1564,14 @@
       "effectIds": [
         2
       ],
-      "skillLv": 1,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           1
         ]
-      ]
+      ],
+      "skillLv": 1
     },
     "id": 94087071,
     "idx": 1,
@@ -1588,7 +1588,6 @@
   {
     "script": {
       "zoom": 1.0,
-      "easeType": "easeInOutSine",
       "pieceIndex2": [
         1,
         0,
@@ -1599,6 +1598,7 @@
         0,
         1
       ],
+      "easeType": "easeInOutSine",
       "moveTime": 0.5
     },
     "id": 94087072,
@@ -1607,14 +1607,14 @@
   },
   {
     "script": {
+      "forceId": 1,
+      "type": "Target",
       "pieceIndexes": [
         1,
         2,
         3
       ],
       "groupId": 0,
-      "type": "Target",
-      "forceId": 1,
       "disp": 1
     },
     "id": 94087072,
@@ -1644,14 +1644,14 @@
       "effectIds": [
         2
       ],
-      "skillLv": 1,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           1
         ]
-      ]
+      ],
+      "skillLv": 1
     },
     "id": 94087073,
     "idx": 1,
@@ -1683,8 +1683,8 @@
   },
   {
     "script": {
-      "easeType": "easeInOutSine",
       "zoom": 1.0,
+      "easeType": "easeInOutSine",
       "pieceIndex": [
         1,
         0,
@@ -1789,14 +1789,14 @@
       "effectIds": [
         2
       ],
-      "skillLv": 1,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           1
         ]
-      ]
+      ],
+      "skillLv": 1
     },
     "id": 94087082,
     "idx": 1,
@@ -1812,13 +1812,13 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         20,
         21,
         37
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087083,
@@ -1871,11 +1871,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         5
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087083,
@@ -1925,7 +1925,6 @@
   {
     "script": {
       "zoom": 1.0,
-      "easeType": "easeInOutSine",
       "pieceIndex2": [
         1,
         0,
@@ -1936,6 +1935,7 @@
         0,
         1
       ],
+      "easeType": "easeInOutSine",
       "moveTime": 0.5
     },
     "id": 94087083,
@@ -1944,13 +1944,13 @@
   },
   {
     "script": {
+      "forceId": 1,
+      "type": "Target",
       "pieceIndexes": [
         1,
         2
       ],
       "groupId": 0,
-      "type": "Target",
-      "forceId": 1,
       "disp": 1
     },
     "id": 94087083,
@@ -1980,14 +1980,14 @@
       "effectIds": [
         2
       ],
-      "skillLv": 1,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           1
         ]
-      ]
+      ],
+      "skillLv": 1
     },
     "id": 94087084,
     "idx": 1,
@@ -2011,11 +2011,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         5
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087086,
@@ -2033,9 +2033,9 @@
   },
   {
     "script": {
-      "squareIndex1": 5,
+      "squareIndex2": 4,
       "effectId": 1,
-      "squareIndex2": 4
+      "squareIndex1": 5
     },
     "id": 94087086,
     "idx": 3,
@@ -2043,9 +2043,9 @@
   },
   {
     "script": {
-      "squareIndex1": 5,
+      "squareIndex2": 10,
       "effectId": 1,
-      "squareIndex2": 10
+      "squareIndex1": 5
     },
     "id": 94087086,
     "idx": 4,
@@ -2066,13 +2066,13 @@
         2,
         2
       ],
-      "groupId": 0,
+      "forceId": 1,
       "pieceIndex": [
         2,
         6,
         7
       ],
-      "forceId": 1
+      "groupId": 0
     },
     "id": 94087086,
     "idx": 6,
@@ -2080,18 +2080,18 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087003,
-        94087004,
-        94087004
-      ],
+      "forceId": 1,
       "pieceIndex": [
         1,
         6,
         7
       ],
-      "forceId": 1
+      "aiId": [
+        94087003,
+        94087004,
+        94087004
+      ],
+      "groupId": 0
     },
     "id": 94087086,
     "idx": 7,
@@ -2099,16 +2099,16 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087003,
-        94087003
-      ],
+      "forceId": 1,
       "pieceIndex": [
         6,
         7
       ],
-      "forceId": 1
+      "aiId": [
+        94087003,
+        94087003
+      ],
+      "groupId": 0
     },
     "id": 94087087,
     "idx": 1,
@@ -2116,14 +2116,14 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087021
-      ],
+      "forceId": 1,
       "pieceIndex": [
         2
       ],
-      "forceId": 1
+      "aiId": [
+        94087021
+      ],
+      "groupId": 0
     },
     "id": 94087088,
     "idx": 1,
@@ -2131,14 +2131,14 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087001
-      ],
+      "forceId": 1,
       "pieceIndex": [
         2
       ],
-      "forceId": 1
+      "aiId": [
+        94087001
+      ],
+      "groupId": 0
     },
     "id": 94087089,
     "idx": 1,
@@ -2194,21 +2194,21 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        2
-      ],
+      "skillLv": 1,
+      "skillId": 94087002,
       "effectIds": [
         1,
         5
       ],
-      "skillLv": 1,
-      "skillId": 94087002,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           2
         ]
+      ],
+      "pieceIndexes": [
+        2
       ]
     },
     "id": 94087095,
@@ -2281,21 +2281,21 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        2
-      ],
+      "skillLv": 1,
+      "skillId": 94087002,
       "effectIds": [
         1,
         5
       ],
-      "skillLv": 1,
-      "skillId": 94087002,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           2
         ]
+      ],
+      "pieceIndexes": [
+        2
       ]
     },
     "id": 94087103,
@@ -2328,13 +2328,13 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         20,
         21,
         37
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087106,
@@ -2387,11 +2387,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         5
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087106,
@@ -2441,7 +2441,6 @@
   {
     "script": {
       "zoom": 1.0,
-      "easeType": "easeInOutSine",
       "pieceIndex2": [
         1,
         0,
@@ -2452,6 +2451,7 @@
         0,
         1
       ],
+      "easeType": "easeInOutSine",
       "moveTime": 0.5
     },
     "id": 94087106,
@@ -2460,13 +2460,13 @@
   },
   {
     "script": {
+      "forceId": 1,
+      "type": "Target",
       "pieceIndexes": [
         1,
         2
       ],
       "groupId": 0,
-      "type": "Target",
-      "forceId": 1,
       "disp": 1
     },
     "id": 94087106,
@@ -2496,14 +2496,14 @@
       "effectIds": [
         2
       ],
-      "skillLv": 1,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           1
         ]
-      ]
+      ],
+      "skillLv": 1
     },
     "id": 94087107,
     "idx": 1,
@@ -2527,11 +2527,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         5
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087109,
@@ -2549,9 +2549,9 @@
   },
   {
     "script": {
-      "squareIndex1": 5,
+      "squareIndex2": 4,
       "effectId": 1,
-      "squareIndex2": 4
+      "squareIndex1": 5
     },
     "id": 94087109,
     "idx": 3,
@@ -2559,9 +2559,9 @@
   },
   {
     "script": {
-      "squareIndex1": 5,
+      "squareIndex2": 10,
       "effectId": 1,
-      "squareIndex2": 10
+      "squareIndex1": 5
     },
     "id": 94087109,
     "idx": 4,
@@ -2582,13 +2582,13 @@
         2,
         2
       ],
-      "groupId": 0,
+      "forceId": 1,
       "pieceIndex": [
         2,
         7,
         10
       ],
-      "forceId": 1
+      "groupId": 0
     },
     "id": 94087109,
     "idx": 6,
@@ -2596,18 +2596,18 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087003,
-        94087004,
-        94087004
-      ],
+      "forceId": 1,
       "pieceIndex": [
         1,
         7,
         10
       ],
-      "forceId": 1
+      "aiId": [
+        94087003,
+        94087004,
+        94087004
+      ],
+      "groupId": 0
     },
     "id": 94087109,
     "idx": 7,
@@ -2615,16 +2615,16 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087003,
-        94087003
-      ],
+      "forceId": 1,
       "pieceIndex": [
         7,
         10
       ],
-      "forceId": 1
+      "aiId": [
+        94087003,
+        94087003
+      ],
+      "groupId": 0
     },
     "id": 94087110,
     "idx": 1,
@@ -2632,14 +2632,14 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087021
-      ],
+      "forceId": 1,
       "pieceIndex": [
         2
       ],
-      "forceId": 1
+      "aiId": [
+        94087021
+      ],
+      "groupId": 0
     },
     "id": 94087111,
     "idx": 1,
@@ -2647,14 +2647,14 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087001
-      ],
+      "forceId": 1,
       "pieceIndex": [
         2
       ],
-      "forceId": 1
+      "aiId": [
+        94087001
+      ],
+      "groupId": 0
     },
     "id": 94087112,
     "idx": 1,
@@ -2710,21 +2710,21 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        2
-      ],
+      "skillLv": 1,
+      "skillId": 94087002,
       "effectIds": [
         1,
         5
       ],
-      "skillLv": 1,
-      "skillId": 94087002,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           2
         ]
+      ],
+      "pieceIndexes": [
+        2
       ]
     },
     "id": 94087118,
@@ -2797,21 +2797,21 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        2
-      ],
+      "skillLv": 1,
+      "skillId": 94087002,
       "effectIds": [
         1,
         5
       ],
-      "skillLv": 1,
-      "skillId": 94087002,
       "actorEffectPieceIndex": [
         [
           1,
           0,
           2
         ]
+      ],
+      "pieceIndexes": [
+        2
       ]
     },
     "id": 94087126,
@@ -2845,7 +2845,6 @@
   {
     "script": {
       "zoom": 1.0,
-      "easeType": "easeInOutSine",
       "pieceIndex2": [
         1,
         0,
@@ -2856,6 +2855,7 @@
         0,
         2
       ],
+      "easeType": "easeInOutSine",
       "moveTime": 0.5
     },
     "id": 94087129,
@@ -2906,8 +2906,8 @@
   },
   {
     "script": {
-      "easeType": "easeInOutSine",
       "zoom": 1.0,
+      "easeType": "easeInOutSine",
       "pieceIndex": [
         1,
         0,
@@ -2998,7 +2998,6 @@
   {
     "script": {
       "zoom": 1.0,
-      "easeType": "easeInOutSine",
       "pieceIndex2": [
         1,
         0,
@@ -3009,6 +3008,7 @@
         0,
         2
       ],
+      "easeType": "easeInOutSine",
       "moveTime": 0.5
     },
     "id": 94087134,
@@ -3059,8 +3059,8 @@
   },
   {
     "script": {
-      "easeType": "easeInOutSine",
       "zoom": 1.0,
+      "easeType": "easeInOutSine",
       "pieceIndex": [
         1,
         0,
@@ -3150,11 +3150,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         29
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087140,
@@ -3203,12 +3203,12 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         13,
         14
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087140,
@@ -3276,11 +3276,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         13
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087141,
@@ -3298,9 +3298,9 @@
   },
   {
     "script": {
-      "squareIndex1": 13,
+      "squareIndex2": 33,
       "effectId": 1,
-      "squareIndex2": 33
+      "squareIndex1": 13
     },
     "id": 94087141,
     "idx": 3,
@@ -3308,9 +3308,9 @@
   },
   {
     "script": {
-      "squareIndex1": 13,
+      "squareIndex2": 36,
       "effectId": 1,
-      "squareIndex2": 36
+      "squareIndex1": 13
     },
     "id": 94087141,
     "idx": 4,
@@ -3326,14 +3326,14 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087001
-      ],
+      "forceId": 1,
       "pieceIndex": [
         7
       ],
-      "forceId": 1
+      "aiId": [
+        94087001
+      ],
+      "groupId": 0
     },
     "id": 94087141,
     "idx": 6,
@@ -3341,11 +3341,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         14
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087142,
@@ -3363,9 +3363,9 @@
   },
   {
     "script": {
-      "squareIndex1": 14,
+      "squareIndex2": 27,
       "effectId": 1,
-      "squareIndex2": 27
+      "squareIndex1": 14
     },
     "id": 94087142,
     "idx": 3,
@@ -3373,9 +3373,9 @@
   },
   {
     "script": {
-      "squareIndex1": 14,
+      "squareIndex2": 31,
       "effectId": 1,
-      "squareIndex2": 31
+      "squareIndex1": 14
     },
     "id": 94087142,
     "idx": 4,
@@ -3391,14 +3391,14 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087001
-      ],
+      "forceId": 1,
       "pieceIndex": [
         7
       ],
-      "forceId": 1
+      "aiId": [
+        94087001
+      ],
+      "groupId": 0
     },
     "id": 94087142,
     "idx": 6,
@@ -3406,11 +3406,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         13
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087143,
@@ -3428,9 +3428,9 @@
   },
   {
     "script": {
-      "squareIndex1": 13,
+      "squareIndex2": 33,
       "effectId": 1,
-      "squareIndex2": 33
+      "squareIndex1": 13
     },
     "id": 94087143,
     "idx": 3,
@@ -3438,9 +3438,9 @@
   },
   {
     "script": {
-      "squareIndex1": 13,
+      "squareIndex2": 36,
       "effectId": 1,
-      "squareIndex2": 36
+      "squareIndex1": 13
     },
     "id": 94087143,
     "idx": 4,
@@ -3448,11 +3448,11 @@
   },
   {
     "script": {
+      "zoom": 1.0,
       "easeType": "easeInOutSine",
       "squareIndexes": [
         14
       ],
-      "zoom": 1.0,
       "moveTime": 0.5
     },
     "id": 94087144,
@@ -3470,9 +3470,9 @@
   },
   {
     "script": {
-      "squareIndex1": 14,
+      "squareIndex2": 27,
       "effectId": 1,
-      "squareIndex2": 27
+      "squareIndex1": 14
     },
     "id": 94087144,
     "idx": 3,
@@ -3480,9 +3480,9 @@
   },
   {
     "script": {
-      "squareIndex1": 14,
+      "squareIndex2": 31,
       "effectId": 1,
-      "squareIndex2": 31
+      "squareIndex1": 14
     },
     "id": 94087144,
     "idx": 4,
@@ -3594,15 +3594,15 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        9,
-        10
-      ],
+      "skillLv": 1,
+      "skillId": 94087035,
       "effectIds": [
         3
       ],
-      "skillLv": 1,
-      "skillId": 94087035
+      "pieceIndexes": [
+        9,
+        10
+      ]
     },
     "id": 94087155,
     "idx": 1,
@@ -3610,14 +3610,14 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        1
-      ],
+      "skillLv": 1,
+      "skillId": 94087034,
       "effectIds": [
         4
       ],
-      "skillLv": 1,
-      "skillId": 94087034
+      "pieceIndexes": [
+        1
+      ]
     },
     "id": 94087155,
     "idx": 2,
@@ -3649,8 +3649,8 @@
   },
   {
     "script": {
-      "easeType": "easeInOutSine",
       "zoom": 1.0,
+      "easeType": "easeInOutSine",
       "pieceIndex": [
         1,
         0,
@@ -3704,8 +3704,8 @@
   },
   {
     "script": {
-      "easeType": "easeInOutSine",
       "zoom": 1.0,
+      "easeType": "easeInOutSine",
       "pieceIndex": [
         1,
         0,
@@ -3817,9 +3817,7 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        3
-      ],
+      "skillId": 94087003,
       "actorEffectPieceIndex": [
         [
           1,
@@ -3827,10 +3825,12 @@
           2
         ]
       ],
-      "skillId": 94087003,
-      "skillLv": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
+        3
+      ],
+      "skillLv": 1,
+      "pieceIndexes": [
         3
       ]
     },
@@ -3856,9 +3856,7 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        2
-      ],
+      "skillId": 94087003,
       "actorEffectPieceIndex": [
         [
           1,
@@ -3866,11 +3864,13 @@
           3
         ]
       ],
-      "skillId": 94087003,
-      "skillLv": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         3
+      ],
+      "skillLv": 1,
+      "pieceIndexes": [
+        2
       ]
     },
     "id": 94087161,
@@ -3887,8 +3887,8 @@
   },
   {
     "script": {
-      "bossIdx": 1,
-      "status": 0
+      "status": 0,
+      "bossIdx": 1
     },
     "id": 94087162,
     "idx": 1,
@@ -3905,11 +3905,11 @@
   {
     "script": {
       "zoom": 1.6,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087162,
@@ -3918,8 +3918,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "OmenRight"
+      "animationName": "OmenRight",
+      "objectName": "Typhon"
     },
     "id": 94087162,
     "idx": 4,
@@ -3936,11 +3936,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeOutQuad",
       "pos": [
         0,
         300
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 0.8
     },
     "id": 94087162,
@@ -3983,11 +3983,11 @@
   {
     "script": {
       "zoom": 2.4,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         -319
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087162,
@@ -4014,8 +4014,8 @@
   },
   {
     "script": {
-      "bossIdx": 1,
-      "status": 1
+      "status": 1,
+      "bossIdx": 1
     },
     "id": 94087163,
     "idx": 1,
@@ -4032,11 +4032,11 @@
   {
     "script": {
       "zoom": 1.6,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087163,
@@ -4045,8 +4045,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "OmenLeft"
+      "animationName": "OmenLeft",
+      "objectName": "Typhon"
     },
     "id": 94087163,
     "idx": 4,
@@ -4063,11 +4063,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeOutQuad",
       "pos": [
         0,
         300
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 0.8
     },
     "id": 94087163,
@@ -4110,11 +4110,11 @@
   {
     "script": {
       "zoom": 2.4,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         -319
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087163,
@@ -4159,11 +4159,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087165,
@@ -4197,8 +4197,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "BreathRight"
+      "animationName": "BreathRight",
+      "objectName": "Typhon"
     },
     "id": 94087165,
     "idx": 5,
@@ -4207,11 +4207,11 @@
   {
     "script": {
       "zoom": 1.9,
+      "easeType": "easeOutQuad",
       "pos": [
         -40,
         380
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 1.0
     },
     "id": 94087165,
@@ -4238,11 +4238,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         100,
         -15
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 0.3
     },
     "id": 94087165,
@@ -4260,11 +4260,11 @@
   {
     "script": {
       "zoom": 2.3,
+      "easeType": "easeInOutSine",
       "pos": [
         120,
         -250
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087165,
@@ -4281,16 +4281,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087018,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087165,
@@ -4301,10 +4301,10 @@
     "script": {
       "WarBoardBreakPointDamage": 1,
       "skillId": 94087004,
-      "bossProcessType": 1,
       "skillLv": 1,
+      "noActorEffect": 1,
       "squareIndexGroup": 94087001,
-      "noActorEffect": 1
+      "bossProcessType": 1
     },
     "id": 94087165,
     "idx": 14,
@@ -4312,16 +4312,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087019,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087165,
@@ -4353,11 +4353,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087166,
@@ -4391,8 +4391,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "BreathLeft"
+      "animationName": "BreathLeft",
+      "objectName": "Typhon"
     },
     "id": 94087166,
     "idx": 5,
@@ -4401,11 +4401,11 @@
   {
     "script": {
       "zoom": 1.9,
+      "easeType": "easeOutQuad",
       "pos": [
         40,
         380
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 1.0
     },
     "id": 94087166,
@@ -4432,11 +4432,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         -100,
         -15
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 0.3
     },
     "id": 94087166,
@@ -4454,11 +4454,11 @@
   {
     "script": {
       "zoom": 2.3,
+      "easeType": "easeInOutSine",
       "pos": [
         -120,
         -250
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087166,
@@ -4475,16 +4475,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087018,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087166,
@@ -4495,10 +4495,10 @@
     "script": {
       "WarBoardBreakPointDamage": 1,
       "skillId": 94087004,
-      "bossProcessType": 1,
       "skillLv": 1,
+      "noActorEffect": 1,
       "squareIndexGroup": 94087002,
-      "noActorEffect": 1
+      "bossProcessType": 1
     },
     "id": 94087166,
     "idx": 14,
@@ -4506,16 +4506,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087019,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087166,
@@ -4546,8 +4546,8 @@
   },
   {
     "script": {
-      "bossIdx": 1,
-      "status": 0
+      "status": 0,
+      "bossIdx": 1
     },
     "id": 94087167,
     "idx": 1,
@@ -4564,11 +4564,11 @@
   {
     "script": {
       "zoom": 1.6,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087167,
@@ -4577,8 +4577,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "OmenRight"
+      "animationName": "OmenRight",
+      "objectName": "Typhon"
     },
     "id": 94087167,
     "idx": 4,
@@ -4595,11 +4595,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeOutQuad",
       "pos": [
         0,
         300
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 0.8
     },
     "id": 94087167,
@@ -4642,11 +4642,11 @@
   {
     "script": {
       "zoom": 2.4,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         -319
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087167,
@@ -4664,8 +4664,8 @@
   },
   {
     "script": {
-      "bossIdx": 1,
-      "status": 1
+      "status": 1,
+      "bossIdx": 1
     },
     "id": 94087168,
     "idx": 1,
@@ -4682,11 +4682,11 @@
   {
     "script": {
       "zoom": 1.6,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087168,
@@ -4695,8 +4695,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "OmenLeft"
+      "animationName": "OmenLeft",
+      "objectName": "Typhon"
     },
     "id": 94087168,
     "idx": 4,
@@ -4713,11 +4713,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeOutQuad",
       "pos": [
         0,
         300
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 0.8
     },
     "id": 94087168,
@@ -4760,11 +4760,11 @@
   {
     "script": {
       "zoom": 2.4,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         -319
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087168,
@@ -4800,11 +4800,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087170,
@@ -4830,8 +4830,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "BreathRight"
+      "animationName": "BreathRight",
+      "objectName": "Typhon"
     },
     "id": 94087170,
     "idx": 4,
@@ -4840,11 +4840,11 @@
   {
     "script": {
       "zoom": 1.9,
+      "easeType": "easeOutQuad",
       "pos": [
         -40,
         380
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 1.0
     },
     "id": 94087170,
@@ -4871,11 +4871,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         100,
         -15
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 0.3
     },
     "id": 94087170,
@@ -4893,11 +4893,11 @@
   {
     "script": {
       "zoom": 2.3,
+      "easeType": "easeInOutSine",
       "pos": [
         120,
         -250
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087170,
@@ -4914,16 +4914,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087018,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087170,
@@ -4934,10 +4934,10 @@
     "script": {
       "WarBoardBreakPointDamage": 1,
       "skillId": 94087004,
-      "bossProcessType": 1,
       "skillLv": 1,
+      "noActorEffect": 1,
       "squareIndexGroup": 94087001,
-      "noActorEffect": 1
+      "bossProcessType": 1
     },
     "id": 94087170,
     "idx": 13,
@@ -4945,16 +4945,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087019,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087170,
@@ -4986,11 +4986,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087171,
@@ -5016,8 +5016,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "BreathLeft"
+      "animationName": "BreathLeft",
+      "objectName": "Typhon"
     },
     "id": 94087171,
     "idx": 4,
@@ -5026,11 +5026,11 @@
   {
     "script": {
       "zoom": 1.9,
+      "easeType": "easeOutQuad",
       "pos": [
         40,
         380
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 1.0
     },
     "id": 94087171,
@@ -5057,11 +5057,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         -100,
         -15
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 0.3
     },
     "id": 94087171,
@@ -5079,11 +5079,11 @@
   {
     "script": {
       "zoom": 2.3,
+      "easeType": "easeInOutSine",
       "pos": [
         -120,
         -250
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087171,
@@ -5100,16 +5100,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087018,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087171,
@@ -5120,10 +5120,10 @@
     "script": {
       "WarBoardBreakPointDamage": 1,
       "skillId": 94087004,
-      "bossProcessType": 1,
       "skillLv": 1,
+      "noActorEffect": 1,
       "squareIndexGroup": 94087002,
-      "noActorEffect": 1
+      "bossProcessType": 1
     },
     "id": 94087171,
     "idx": 13,
@@ -5131,16 +5131,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087019,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087171,
@@ -5203,9 +5203,7 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        1
-      ],
+      "skillId": 94087005,
       "actorEffectPieceIndex": [
         [
           1,
@@ -5213,11 +5211,13 @@
           1
         ]
       ],
-      "skillId": 94087005,
-      "skillLv": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "skillLv": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087173,
@@ -5264,15 +5264,15 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087016,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087174,
@@ -5335,15 +5335,15 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        9,
-        10
-      ],
+      "skillLv": 1,
+      "skillId": 94087035,
       "effectIds": [
         3
       ],
-      "skillLv": 1,
-      "skillId": 94087035
+      "pieceIndexes": [
+        9,
+        10
+      ]
     },
     "id": 94087178,
     "idx": 1,
@@ -5351,14 +5351,14 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        1
-      ],
+      "skillLv": 1,
+      "skillId": 94087034,
       "effectIds": [
         4
       ],
-      "skillLv": 1,
-      "skillId": 94087034
+      "pieceIndexes": [
+        1
+      ]
     },
     "id": 94087178,
     "idx": 2,
@@ -5390,8 +5390,8 @@
   },
   {
     "script": {
-      "easeType": "easeInOutSine",
       "zoom": 1.0,
+      "easeType": "easeInOutSine",
       "pieceIndex": [
         1,
         0,
@@ -5445,8 +5445,8 @@
   },
   {
     "script": {
-      "easeType": "easeInOutSine",
       "zoom": 1.0,
+      "easeType": "easeInOutSine",
       "pieceIndex": [
         1,
         0,
@@ -5558,9 +5558,7 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        3
-      ],
+      "skillId": 94087003,
       "actorEffectPieceIndex": [
         [
           1,
@@ -5568,10 +5566,12 @@
           2
         ]
       ],
-      "skillId": 94087003,
-      "skillLv": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
+        3
+      ],
+      "skillLv": 1,
+      "pieceIndexes": [
         3
       ]
     },
@@ -5597,9 +5597,7 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        2
-      ],
+      "skillId": 94087003,
       "actorEffectPieceIndex": [
         [
           1,
@@ -5607,11 +5605,13 @@
           3
         ]
       ],
-      "skillId": 94087003,
-      "skillLv": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         3
+      ],
+      "skillLv": 1,
+      "pieceIndexes": [
+        2
       ]
     },
     "id": 94087184,
@@ -5628,8 +5628,8 @@
   },
   {
     "script": {
-      "bossIdx": 1,
-      "status": 0
+      "status": 0,
+      "bossIdx": 1
     },
     "id": 94087185,
     "idx": 1,
@@ -5646,11 +5646,11 @@
   {
     "script": {
       "zoom": 1.6,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087185,
@@ -5659,8 +5659,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "OmenRight"
+      "animationName": "OmenRight",
+      "objectName": "Typhon"
     },
     "id": 94087185,
     "idx": 4,
@@ -5677,11 +5677,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeOutQuad",
       "pos": [
         0,
         300
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 0.8
     },
     "id": 94087185,
@@ -5724,11 +5724,11 @@
   {
     "script": {
       "zoom": 2.4,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         -319
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087185,
@@ -5755,8 +5755,8 @@
   },
   {
     "script": {
-      "bossIdx": 1,
-      "status": 1
+      "status": 1,
+      "bossIdx": 1
     },
     "id": 94087186,
     "idx": 1,
@@ -5773,11 +5773,11 @@
   {
     "script": {
       "zoom": 1.6,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087186,
@@ -5786,8 +5786,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "OmenLeft"
+      "animationName": "OmenLeft",
+      "objectName": "Typhon"
     },
     "id": 94087186,
     "idx": 4,
@@ -5804,11 +5804,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeOutQuad",
       "pos": [
         0,
         300
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 0.8
     },
     "id": 94087186,
@@ -5851,11 +5851,11 @@
   {
     "script": {
       "zoom": 2.4,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         -319
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087186,
@@ -5900,11 +5900,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087188,
@@ -5938,8 +5938,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "BreathRight"
+      "animationName": "BreathRight",
+      "objectName": "Typhon"
     },
     "id": 94087188,
     "idx": 5,
@@ -5948,11 +5948,11 @@
   {
     "script": {
       "zoom": 1.9,
+      "easeType": "easeOutQuad",
       "pos": [
         -40,
         380
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 1.0
     },
     "id": 94087188,
@@ -5979,11 +5979,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         100,
         -15
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 0.3
     },
     "id": 94087188,
@@ -6001,11 +6001,11 @@
   {
     "script": {
       "zoom": 2.3,
+      "easeType": "easeInOutSine",
       "pos": [
         120,
         -250
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087188,
@@ -6022,16 +6022,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087018,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087188,
@@ -6042,10 +6042,10 @@
     "script": {
       "WarBoardBreakPointDamage": 1,
       "skillId": 94087004,
-      "bossProcessType": 1,
       "skillLv": 1,
+      "noActorEffect": 1,
       "squareIndexGroup": 94087003,
-      "noActorEffect": 1
+      "bossProcessType": 1
     },
     "id": 94087188,
     "idx": 14,
@@ -6053,16 +6053,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087019,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087188,
@@ -6094,11 +6094,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087189,
@@ -6132,8 +6132,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "BreathLeft"
+      "animationName": "BreathLeft",
+      "objectName": "Typhon"
     },
     "id": 94087189,
     "idx": 5,
@@ -6142,11 +6142,11 @@
   {
     "script": {
       "zoom": 1.9,
+      "easeType": "easeOutQuad",
       "pos": [
         40,
         380
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 1.0
     },
     "id": 94087189,
@@ -6173,11 +6173,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         -100,
         -15
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 0.3
     },
     "id": 94087189,
@@ -6195,11 +6195,11 @@
   {
     "script": {
       "zoom": 2.3,
+      "easeType": "easeInOutSine",
       "pos": [
         -120,
         -250
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087189,
@@ -6216,16 +6216,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087018,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087189,
@@ -6236,10 +6236,10 @@
     "script": {
       "WarBoardBreakPointDamage": 1,
       "skillId": 94087004,
-      "bossProcessType": 1,
       "skillLv": 1,
+      "noActorEffect": 1,
       "squareIndexGroup": 94087004,
-      "noActorEffect": 1
+      "bossProcessType": 1
     },
     "id": 94087189,
     "idx": 14,
@@ -6247,16 +6247,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087019,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087189,
@@ -6287,8 +6287,8 @@
   },
   {
     "script": {
-      "bossIdx": 1,
-      "status": 0
+      "status": 0,
+      "bossIdx": 1
     },
     "id": 94087190,
     "idx": 1,
@@ -6305,11 +6305,11 @@
   {
     "script": {
       "zoom": 1.6,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087190,
@@ -6318,8 +6318,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "OmenRight"
+      "animationName": "OmenRight",
+      "objectName": "Typhon"
     },
     "id": 94087190,
     "idx": 4,
@@ -6336,11 +6336,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeOutQuad",
       "pos": [
         0,
         300
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 0.8
     },
     "id": 94087190,
@@ -6383,11 +6383,11 @@
   {
     "script": {
       "zoom": 2.4,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         -319
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087190,
@@ -6405,8 +6405,8 @@
   },
   {
     "script": {
-      "bossIdx": 1,
-      "status": 1
+      "status": 1,
+      "bossIdx": 1
     },
     "id": 94087191,
     "idx": 1,
@@ -6423,11 +6423,11 @@
   {
     "script": {
       "zoom": 1.6,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087191,
@@ -6436,8 +6436,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "OmenLeft"
+      "animationName": "OmenLeft",
+      "objectName": "Typhon"
     },
     "id": 94087191,
     "idx": 4,
@@ -6454,11 +6454,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeOutQuad",
       "pos": [
         0,
         300
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 0.8
     },
     "id": 94087191,
@@ -6501,11 +6501,11 @@
   {
     "script": {
       "zoom": 2.4,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         -319
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087191,
@@ -6541,11 +6541,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087193,
@@ -6571,8 +6571,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "BreathRight"
+      "animationName": "BreathRight",
+      "objectName": "Typhon"
     },
     "id": 94087193,
     "idx": 4,
@@ -6581,11 +6581,11 @@
   {
     "script": {
       "zoom": 1.9,
+      "easeType": "easeOutQuad",
       "pos": [
         -40,
         380
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 1.0
     },
     "id": 94087193,
@@ -6612,11 +6612,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         100,
         -15
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 0.3
     },
     "id": 94087193,
@@ -6634,11 +6634,11 @@
   {
     "script": {
       "zoom": 2.3,
+      "easeType": "easeInOutSine",
       "pos": [
         120,
         -250
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087193,
@@ -6655,16 +6655,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087018,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087193,
@@ -6675,10 +6675,10 @@
     "script": {
       "WarBoardBreakPointDamage": 1,
       "skillId": 94087004,
-      "bossProcessType": 1,
       "skillLv": 1,
+      "noActorEffect": 1,
       "squareIndexGroup": 94087003,
-      "noActorEffect": 1
+      "bossProcessType": 1
     },
     "id": 94087193,
     "idx": 13,
@@ -6686,16 +6686,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087019,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087193,
@@ -6727,11 +6727,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         0,
         317
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087194,
@@ -6757,8 +6757,8 @@
   },
   {
     "script": {
-      "objectName": "Typhon",
-      "animationName": "BreathLeft"
+      "animationName": "BreathLeft",
+      "objectName": "Typhon"
     },
     "id": 94087194,
     "idx": 4,
@@ -6767,11 +6767,11 @@
   {
     "script": {
       "zoom": 1.9,
+      "easeType": "easeOutQuad",
       "pos": [
         40,
         380
       ],
-      "easeType": "easeOutQuad",
       "moveTime": 1.0
     },
     "id": 94087194,
@@ -6798,11 +6798,11 @@
   {
     "script": {
       "zoom": 2.0,
+      "easeType": "easeInOutSine",
       "pos": [
         -100,
         -15
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 0.3
     },
     "id": 94087194,
@@ -6820,11 +6820,11 @@
   {
     "script": {
       "zoom": 2.3,
+      "easeType": "easeInOutSine",
       "pos": [
         -120,
         -250
       ],
-      "easeType": "easeInOutSine",
       "moveTime": 1.0
     },
     "id": 94087194,
@@ -6841,16 +6841,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087018,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087194,
@@ -6861,10 +6861,10 @@
     "script": {
       "WarBoardBreakPointDamage": 1,
       "skillId": 94087004,
-      "bossProcessType": 1,
       "skillLv": 1,
+      "noActorEffect": 1,
       "squareIndexGroup": 94087004,
-      "noActorEffect": 1
+      "bossProcessType": 1
     },
     "id": 94087194,
     "idx": 13,
@@ -6872,16 +6872,16 @@
   },
   {
     "script": {
-      "noMoveTargetCamera": 1,
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087019,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "noMoveTargetCamera": 1,
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087194,
@@ -6944,9 +6944,7 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        1
-      ],
+      "skillId": 94087005,
       "actorEffectPieceIndex": [
         [
           1,
@@ -6954,11 +6952,13 @@
           1
         ]
       ],
-      "skillId": 94087005,
-      "skillLv": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "skillLv": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087196,
@@ -7005,15 +7005,15 @@
   },
   {
     "script": {
-      "pieceIndexes": [
-        1
-      ],
       "skillId": 94087016,
-      "skillLv": 1,
-      "noActorEffect": 1,
       "noMoveLastPieceCamera": 1,
       "effectIds": [
         0
+      ],
+      "skillLv": 1,
+      "noActorEffect": 1,
+      "pieceIndexes": [
+        1
       ]
     },
     "id": 94087197,
@@ -7076,10 +7076,10 @@
   },
   {
     "script": {
+      "type": "Goal",
       "squareIndexes": [
         1
       ],
-      "type": "Goal",
       "disp": 1
     },
     "id": 94087201,
@@ -7151,10 +7151,10 @@
   },
   {
     "script": {
+      "type": "Goal",
       "squareIndexes": [
         29
       ],
-      "type": "Goal",
       "disp": 1
     },
     "id": 94087206,
@@ -7250,14 +7250,14 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087001
-      ],
+      "forceId": 1,
       "pieceIndex": [
         1
       ],
-      "forceId": 1
+      "aiId": [
+        94087001
+      ],
+      "groupId": 0
     },
     "id": 94087215,
     "idx": 1,
@@ -7265,14 +7265,14 @@
   },
   {
     "script": {
-      "groupId": 0,
-      "aiId": [
-        94087001
-      ],
+      "forceId": 1,
       "pieceIndex": [
         1
       ],
-      "forceId": 1
+      "aiId": [
+        94087001
+      ],
+      "groupId": 0
     },
     "id": 94087216,
     "idx": 1,
