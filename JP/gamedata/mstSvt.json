@@ -7507,9 +7507,9 @@
       2
     ],
     "script": {
-      "HideInAnimNode": "en_body",
       "coinRoomCheck": 1,
-      "cameraActionId": 400
+      "cameraActionId": 400,
+      "HideInAnimNode": "en_body"
     },
     "id": 204100,
     "baseSvtId": 204100,
@@ -8130,12 +8130,12 @@
       2
     ],
     "script": {
-      "HideInAnimNode": "en_body",
-      "supportLimitCountToDispLimitCount": 1,
       "assumedEffectId": [
         2050001
       ],
-      "cameraActionId": 574
+      "supportLimitCountToDispLimitCount": 1,
+      "cameraActionId": 574,
+      "HideInAnimNode": "en_body"
     },
     "id": 205000,
     "baseSvtId": 205000,
@@ -11800,9 +11800,9 @@
       2
     ],
     "script": {
-      "HideInAnimNode": "en_body",
       "supportLimitCountToDispLimitCount": 1,
-      "cameraActionId": 444
+      "cameraActionId": 444,
+      "HideInAnimNode": "en_body"
     },
     "id": 304800,
     "baseSvtId": 304800,
@@ -11864,9 +11864,9 @@
       2
     ],
     "script": {
-      "HideInAnimNode": "en_body",
       "coinRoomCheck": 1,
-      "cameraActionId": 467
+      "cameraActionId": 467,
+      "HideInAnimNode": "en_body"
     },
     "id": 304900,
     "baseSvtId": 304900,
@@ -12831,8 +12831,8 @@
       2
     ],
     "script": {
-      "isRegistFirstGetTime": 1,
       "supportLimitCountToDispLimitCount": 1,
+      "isRegistFirstGetTime": 1,
       "cameraActionId": 687
     },
     "id": 306200,
@@ -21680,6 +21680,74 @@
     "flag": 8
   },
   {
+    "relateQuestIds": [],
+    "individuality": [
+      5000,
+      506200,
+      104,
+      2,
+      202,
+      301,
+      303,
+      1000,
+      405,
+      2654,
+      2858,
+      10068
+    ],
+    "classPassive": [
+      83450,
+      80552,
+      2744150,
+      2745650
+    ],
+    "cardIds": [
+      3,
+      1,
+      1,
+      2,
+      2
+    ],
+    "script": {
+      "tdSeqUnitCond": [
+        -1,
+        40167301
+      ],
+      "cameraActionId": 1042
+    },
+    "id": 506200,
+    "baseSvtId": 506200,
+    "name": "蒼崎橙子",
+    "ruby": "アオザキトウコ",
+    "battleName": "蒼崎橙子",
+    "classId": 5,
+    "type": 1,
+    "limitMax": 4,
+    "rewardLv": 90,
+    "friendshipId": 1046,
+    "maxFriendshipRank": 10,
+    "genderType": 2,
+    "attri": 1,
+    "combineSkillId": 506200,
+    "combineLimitId": 506200,
+    "sellQp": 5000,
+    "sellMana": 9,
+    "sellRarePri": 5,
+    "expType": 25,
+    "combineMaterialId": 5,
+    "cost": 16,
+    "battleSize": 3,
+    "hpGaugeY": -250,
+    "starRate": 110,
+    "deathRate": 330,
+    "attackAttri": 3,
+    "illustratorId": 14,
+    "cvId": 287,
+    "collectionNo": 490,
+    "materialStoryPriority": 1000,
+    "flag": 0
+  },
+  {
     "relateQuestIds": [
       91600101,
       94008001,
@@ -21983,11 +22051,11 @@
       2
     ],
     "script": {
-      "HideInAnimNode": "en_body",
       "assumedEffectId": [
         6007001
       ],
-      "cameraActionId": 556
+      "cameraActionId": 556,
+      "HideInAnimNode": "en_body"
     },
     "id": 600700,
     "baseSvtId": 600700,
@@ -23766,8 +23834,8 @@
       2
     ],
     "script": {
-      "cameraActionId": 295,
-      "coinRoomCheck": 1
+      "coinRoomCheck": 1,
+      "cameraActionId": 295
     },
     "id": 603300,
     "baseSvtId": 603300,
@@ -27186,8 +27254,8 @@
       2
     ],
     "script": {
-      "cameraActionId": 251,
-      "coinRoomCheck": 1
+      "coinRoomCheck": 1,
+      "cameraActionId": 251
     },
     "id": 702800,
     "baseSvtId": 702800,
@@ -27727,8 +27795,8 @@
       2
     ],
     "script": {
-      "cameraActionId": 355,
-      "coinRoomCheck": 1
+      "coinRoomCheck": 1,
+      "cameraActionId": 355
     },
     "id": 703500,
     "baseSvtId": 703500,
@@ -29313,6 +29381,7 @@
         3001009,
         1
       ],
+      "supportLimitCountToDispLimitCount": 1,
       "costumeCondInMaxLimitCount": [
         17,
         4000529,
@@ -29324,7 +29393,6 @@
         3000124,
         3
       ],
-      "supportLimitCountToDispLimitCount": 1,
       "cameraActionId": 287
     },
     "id": 800100,
@@ -29394,6 +29462,7 @@
         3001009,
         1
       ],
+      "supportLimitCountToDispLimitCount": 1,
       "costumeCondInMaxLimitCount": [
         17,
         4000529,
@@ -29405,7 +29474,6 @@
         3000124,
         3
       ],
-      "supportLimitCountToDispLimitCount": 1,
       "cameraActionId": 287
     },
     "id": 800101,
@@ -29475,6 +29543,7 @@
         3001009,
         1
       ],
+      "supportLimitCountToDispLimitCount": 1,
       "costumeCondInMaxLimitCount": [
         17,
         4000529,
@@ -29486,7 +29555,6 @@
         3000124,
         3
       ],
-      "supportLimitCountToDispLimitCount": 1,
       "cameraActionId": 287
     },
     "id": 800102,
@@ -31073,8 +31141,8 @@
       2
     ],
     "script": {
-      "isRegistFirstGetTime": 1,
       "limitCountUpResultServantLimitCount": 1,
+      "isRegistFirstGetTime": 1,
       "cameraActionId": 647
     },
     "id": 901900,
@@ -31787,8 +31855,8 @@
     ],
     "script": {
       "battleHeight": 6000,
-      "HideInAnimNode": "en_body",
-      "cameraActionId": 330
+      "cameraActionId": 330,
+      "HideInAnimNode": "en_body"
     },
     "id": 1000900,
     "baseSvtId": 1000900,
@@ -31935,9 +32003,9 @@
       2
     ],
     "script": {
-      "HideInAnimNode": "en_Head",
       "svtBuffTurnExtend": 1,
-      "cameraActionId": 479
+      "cameraActionId": 479,
+      "HideInAnimNode": "en_Head"
     },
     "id": 1001100,
     "baseSvtId": 1001100,
@@ -35072,11 +35140,6 @@
       2
     ],
     "script": {
-      "HideInAnimNode": "en_body",
-      "tdSeqUnitCond": [
-        40153902,
-        40153901
-      ],
       "battleVoiceSet": {
         "ids": [
           1,
@@ -35090,7 +35153,12 @@
       "assumedEffectId": [
         23006001
       ],
-      "cameraActionId": 611
+      "tdSeqUnitCond": [
+        40153902,
+        40153901
+      ],
+      "cameraActionId": 611,
+      "HideInAnimNode": "en_body"
     },
     "id": 2300600,
     "baseSvtId": 2300600,
@@ -38286,9 +38354,9 @@
       2
     ],
     "script": {
-      "HideInAnimNode": "en_body",
       "supportLimitCountToDispLimitCount": 1,
-      "cameraActionId": 665
+      "cameraActionId": 665,
+      "HideInAnimNode": "en_body"
     },
     "id": 4000100,
     "baseSvtId": 4000100,
@@ -100299,6 +100367,94 @@
       3
     ],
     "script": {},
+    "id": 9312750,
+    "baseSvtId": 9312750,
+    "name": "スノー・クラフト",
+    "ruby": "すのー・くらふと",
+    "battleName": "-",
+    "classId": 1001,
+    "type": 6,
+    "limitMax": 4,
+    "rewardLv": 0,
+    "friendshipId": 1000,
+    "maxFriendshipRank": 0,
+    "genderType": 3,
+    "attri": 2,
+    "combineSkillId": 0,
+    "combineLimitId": 0,
+    "sellQp": 1000,
+    "sellMana": 3,
+    "sellRarePri": 0,
+    "expType": 19,
+    "combineMaterialId": 39,
+    "cost": 9,
+    "battleSize": 2,
+    "hpGaugeY": 0,
+    "starRate": 0,
+    "deathRate": 0,
+    "attackAttri": 1,
+    "illustratorId": 654,
+    "cvId": 0,
+    "collectionNo": 2734,
+    "materialStoryPriority": 1000,
+    "flag": 256
+  },
+  {
+    "relateQuestIds": [],
+    "individuality": [],
+    "classPassive": [],
+    "cardIds": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "script": {},
+    "id": 9312780,
+    "baseSvtId": 9312780,
+    "name": "クライン・ゲート",
+    "ruby": "くらいん・げーと",
+    "battleName": "-",
+    "classId": 1001,
+    "type": 6,
+    "limitMax": 4,
+    "rewardLv": 0,
+    "friendshipId": 1000,
+    "maxFriendshipRank": 0,
+    "genderType": 3,
+    "attri": 2,
+    "combineSkillId": 0,
+    "combineLimitId": 0,
+    "sellQp": 1000,
+    "sellMana": 3,
+    "sellRarePri": 0,
+    "expType": 19,
+    "combineMaterialId": 39,
+    "cost": 9,
+    "battleSize": 2,
+    "hpGaugeY": 0,
+    "starRate": 0,
+    "deathRate": 0,
+    "attackAttri": 1,
+    "illustratorId": 232,
+    "cvId": 0,
+    "collectionNo": 2736,
+    "materialStoryPriority": 1000,
+    "flag": 4
+  },
+  {
+    "relateQuestIds": [],
+    "individuality": [],
+    "classPassive": [],
+    "cardIds": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "script": {},
     "id": 9400010,
     "baseSvtId": 9400010,
     "name": "頑強",
@@ -141665,6 +141821,138 @@
       3
     ],
     "script": {},
+    "id": 9409840,
+    "baseSvtId": 9409840,
+    "name": "厄除けの一矢",
+    "ruby": "やくよけのいっし",
+    "battleName": "-",
+    "classId": 1001,
+    "type": 6,
+    "limitMax": 4,
+    "rewardLv": 0,
+    "friendshipId": 1000,
+    "maxFriendshipRank": 0,
+    "genderType": 3,
+    "attri": 2,
+    "combineSkillId": 0,
+    "combineLimitId": 0,
+    "sellQp": 2000,
+    "sellMana": 5,
+    "sellRarePri": 0,
+    "expType": 20,
+    "combineMaterialId": 25,
+    "cost": 12,
+    "battleSize": 2,
+    "hpGaugeY": 0,
+    "starRate": 0,
+    "deathRate": 0,
+    "attackAttri": 1,
+    "illustratorId": 452,
+    "cvId": 0,
+    "collectionNo": 2731,
+    "materialStoryPriority": 1000,
+    "flag": 512
+  },
+  {
+    "relateQuestIds": [],
+    "individuality": [],
+    "classPassive": [],
+    "cardIds": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "script": {},
+    "id": 9409850,
+    "baseSvtId": 9409850,
+    "name": "明くる年の此方から",
+    "ruby": "あくるとしのこちらから",
+    "battleName": "-",
+    "classId": 1001,
+    "type": 6,
+    "limitMax": 4,
+    "rewardLv": 0,
+    "friendshipId": 1000,
+    "maxFriendshipRank": 0,
+    "genderType": 3,
+    "attri": 2,
+    "combineSkillId": 0,
+    "combineLimitId": 0,
+    "sellQp": 1000,
+    "sellMana": 3,
+    "sellRarePri": 0,
+    "expType": 19,
+    "combineMaterialId": 24,
+    "cost": 9,
+    "battleSize": 2,
+    "hpGaugeY": 0,
+    "starRate": 0,
+    "deathRate": 0,
+    "attackAttri": 1,
+    "illustratorId": 653,
+    "cvId": 0,
+    "collectionNo": 2732,
+    "materialStoryPriority": 1000,
+    "flag": 512
+  },
+  {
+    "relateQuestIds": [],
+    "individuality": [],
+    "classPassive": [],
+    "cardIds": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "script": {},
+    "id": 9409860,
+    "baseSvtId": 9409860,
+    "name": "子羊たちの沈黙",
+    "ruby": "こひつじたちのちんもく",
+    "battleName": "-",
+    "classId": 1001,
+    "type": 6,
+    "limitMax": 4,
+    "rewardLv": 0,
+    "friendshipId": 1000,
+    "maxFriendshipRank": 0,
+    "genderType": 3,
+    "attri": 2,
+    "combineSkillId": 0,
+    "combineLimitId": 0,
+    "sellQp": 500,
+    "sellMana": 1,
+    "sellRarePri": 0,
+    "expType": 18,
+    "combineMaterialId": 23,
+    "cost": 5,
+    "battleSize": 2,
+    "hpGaugeY": 0,
+    "starRate": 0,
+    "deathRate": 0,
+    "attackAttri": 1,
+    "illustratorId": 74,
+    "cvId": 0,
+    "collectionNo": 2733,
+    "materialStoryPriority": 1000,
+    "flag": 512
+  },
+  {
+    "relateQuestIds": [],
+    "individuality": [],
+    "classPassive": [],
+    "cardIds": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "script": {},
     "id": 9501100,
     "baseSvtId": 9501100,
     "name": "英霊結晶・宵闇のフォウくん",
@@ -170041,6 +170329,50 @@
   },
   {
     "relateQuestIds": [],
+    "individuality": [],
+    "classPassive": [],
+    "cardIds": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "script": {},
+    "id": 9810230,
+    "baseSvtId": 9810230,
+    "name": "概念礼装EXPカード：羊を数える",
+    "ruby": "ガイネンレイソウEXPカード：ひつじをかぞえる",
+    "battleName": "-",
+    "classId": 1001,
+    "type": 6,
+    "limitMax": 0,
+    "rewardLv": 0,
+    "friendshipId": 1000,
+    "maxFriendshipRank": 0,
+    "genderType": 3,
+    "attri": 2,
+    "combineSkillId": 0,
+    "combineLimitId": 0,
+    "sellQp": 1,
+    "sellMana": 0,
+    "sellRarePri": 0,
+    "expType": 9999,
+    "combineMaterialId": 34,
+    "cost": 9,
+    "battleSize": 2,
+    "hpGaugeY": 0,
+    "starRate": 0,
+    "deathRate": 0,
+    "attackAttri": 1,
+    "illustratorId": 74,
+    "cvId": 0,
+    "collectionNo": 2735,
+    "materialStoryPriority": 1000,
+    "flag": 16
+  },
+  {
+    "relateQuestIds": [],
     "individuality": [
       5000,
       800100,
@@ -191970,8 +192302,8 @@
     ],
     "script": {
       "battleHeight": 6000,
-      "HideInAnimNode": "en_Head",
-      "cameraActionId": 330
+      "cameraActionId": 330,
+      "HideInAnimNode": "en_Head"
     },
     "id": 9941810,
     "baseSvtId": 9941810,
@@ -202599,8 +202931,8 @@
       3
     ],
     "script": {
-      "cameraActionId": 884,
-      "defaultDeadType": 5
+      "defaultDeadType": 5,
+      "cameraActionId": 884
     },
     "id": 9943680,
     "baseSvtId": 9943680,
@@ -202706,8 +203038,8 @@
       3
     ],
     "script": {
-      "cameraActionId": 886,
-      "defaultDeadType": 5
+      "defaultDeadType": 5,
+      "cameraActionId": 886
     },
     "id": 9943700,
     "baseSvtId": 9943700,
@@ -213853,15 +214185,15 @@
       3
     ],
     "script": {
-      "AddWeakCardWeights": [
-        0,
-        0
-      ],
       "AddWeakCardIds": [
         21,
         22
       ],
-      "cameraActionId": 994
+      "cameraActionId": 994,
+      "AddWeakCardWeights": [
+        0,
+        0
+      ]
     },
     "id": 9945620,
     "baseSvtId": 9945620,
@@ -215903,8 +216235,8 @@
       2
     ],
     "script": {
-      "cameraActionId": 2021,
-      "svtBuffTurnExtend": 1
+      "svtBuffTurnExtend": 1,
+      "cameraActionId": 2021
     },
     "id": 9945940,
     "baseSvtId": 9945940,
@@ -221178,15 +221510,15 @@
       3
     ],
     "script": {
-      "AddWeakCardWeights": [
-        0,
-        0
-      ],
       "AddWeakCardIds": [
         21,
         22
       ],
-      "cameraActionId": 2106
+      "cameraActionId": 2106,
+      "AddWeakCardWeights": [
+        0,
+        0
+      ]
     },
     "id": 9946800,
     "baseSvtId": 9946800,
@@ -228016,8 +228348,8 @@
       3
     ],
     "script": {
-      "battleHeight": 380,
       "defaultDeadType": 8,
+      "battleHeight": 380,
       "cameraActionId": 2218
     },
     "id": 9948080,
@@ -228070,8 +228402,8 @@
       3
     ],
     "script": {
-      "battleHeight": 380,
       "defaultDeadType": 8,
+      "battleHeight": 380,
       "cameraActionId": 2218
     },
     "id": 9948090,
@@ -228124,8 +228456,8 @@
       3
     ],
     "script": {
-      "battleHeight": 380,
       "defaultDeadType": 8,
+      "battleHeight": 380,
       "cameraActionId": 2218
     },
     "id": 9948100,
@@ -228178,8 +228510,8 @@
       3
     ],
     "script": {
-      "battleHeight": 380,
       "defaultDeadType": 8,
+      "battleHeight": 380,
       "cameraActionId": 2218
     },
     "id": 9948110,
@@ -228234,8 +228566,8 @@
       3
     ],
     "script": {
-      "battleHeight": 3100,
       "defaultDeadType": 8,
+      "battleHeight": 3100,
       "cameraActionId": 2219
     },
     "id": 9948120,
@@ -228290,8 +228622,8 @@
       3
     ],
     "script": {
-      "battleHeight": 3100,
       "defaultDeadType": 8,
+      "battleHeight": 3100,
       "cameraActionId": 2219
     },
     "id": 9948130,
@@ -228346,8 +228678,8 @@
       3
     ],
     "script": {
-      "battleHeight": 3100,
       "defaultDeadType": 8,
+      "battleHeight": 3100,
       "cameraActionId": 2219
     },
     "id": 9948140,
@@ -228402,8 +228734,8 @@
       3
     ],
     "script": {
-      "battleHeight": 3100,
       "defaultDeadType": 8,
+      "battleHeight": 3100,
       "cameraActionId": 2219
     },
     "id": 9948150,
@@ -228618,11 +228950,11 @@
       2
     ],
     "script": {
-      "HideInAnimNode": "en_body",
       "assumedEffectId": [
         6007001
       ],
-      "cameraActionId": 2222
+      "cameraActionId": 2222,
+      "HideInAnimNode": "en_body"
     },
     "id": 9948180,
     "baseSvtId": 9948180,

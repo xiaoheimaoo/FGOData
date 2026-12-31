@@ -293,7 +293,6 @@
   },
   {
     "script": {
-      "overwriteGrandGraphImageLimitCount": 0,
       "overwriteClassImageId": [
         [
           40,
@@ -302,7 +301,8 @@
         [
           41
         ]
-      ]
+      ],
+      "overwriteGrandGraphImageLimitCount": 0
     },
     "svtId": 205500
   },
@@ -419,8 +419,8 @@
   },
   {
     "script": {
-      "overWriteServantShortName": "ビショーネ",
-      "svtProfileLimit": 2
+      "svtProfileLimit": 2,
+      "overWriteServantShortName": "ビショーネ"
     },
     "svtId": 305700
   },
@@ -506,8 +506,8 @@
   },
   {
     "script": {
-      "overwriteGrandGraphImageLimitCount": 0,
-      "presentDialogMessageId": 1
+      "presentDialogMessageId": 1,
+      "overwriteGrandGraphImageLimitCount": 0
     },
     "svtId": 404200
   },
@@ -668,19 +668,19 @@
   {
     "script": {
       "overwriteServantCoinName": "プレラーティ",
-      "overwriteServantRecordRuby": "プレラーティ",
+      "commonName": "プレラーティ",
       "overwriteServantRecordName": "プレラーティ",
       "overwriteProfileName": "フランソワ（フランチェスカ）・プレラーティ",
-      "commonName": "プレラーティ"
+      "overwriteServantRecordRuby": "プレラーティ"
     },
     "svtId": 505600
   },
   {
     "script": {
-      "overwriteServantRecordRuby": "プレラーティ",
+      "commonName": "プレラーティ",
       "overwriteServantRecordName": "プレラーティ",
       "overwriteProfileName": "フランソワ（フランチェスカ）・プレラーティ",
-      "commonName": "プレラーティ"
+      "overwriteServantRecordRuby": "プレラーティ"
     },
     "svtId": 505700
   },
@@ -701,6 +701,12 @@
       "overwriteGrandGraphImageLimitCount": 0
     },
     "svtId": 506000
+  },
+  {
+    "script": {
+      "overwriteGrandGraphImageLimitCount": 0
+    },
+    "svtId": 506200
   },
   {
     "script": {
@@ -794,10 +800,10 @@
   },
   {
     "script": {
-      "overwriteGrandGraphImageLimitCount": 0,
       "additionExpandImage": [
         3
-      ]
+      ],
+      "overwriteGrandGraphImageLimitCount": 0
     },
     "svtId": 604700
   },
@@ -1188,8 +1194,8 @@
   },
   {
     "script": {
-      "overwriteGrandGraphImageLimitCount": 0,
-      "ClassImageId": 123
+      "ClassImageId": 123,
+      "overwriteGrandGraphImageLimitCount": 0
     },
     "svtId": 2300400
   },
@@ -1201,17 +1207,17 @@
   },
   {
     "script": {
-      "presentDialogMessageId": 2301200,
+      "addIdentifyText": "男性",
       "overwriteGrandGraphImageLimitCount": 0,
-      "addIdentifyText": "男性"
+      "presentDialogMessageId": 2301200
     },
     "svtId": 2300700
   },
   {
     "script": {
-      "presentDialogMessageId": 2301201,
+      "addIdentifyText": "女性",
       "overwriteGrandGraphImageLimitCount": 0,
-      "addIdentifyText": "女性"
+      "presentDialogMessageId": 2301201
     },
     "svtId": 2300800
   },

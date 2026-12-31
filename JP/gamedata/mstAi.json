@@ -160812,8 +160812,8 @@
       0
     ],
     "script": {
-      "ForcedActionSpeedAnyTime": 1,
-      "NoBackStepNpc": 1
+      "NoBackStepNpc": 1,
+      "ForcedActionSpeedAnyTime": 1
     },
     "id": 306621,
     "idx": 2,
@@ -168449,8 +168449,8 @@
       94080901
     ],
     "script": {
-      "ForcedStepInSpeedAnyTime": 1,
-      "NoBackStepNpc": 1
+      "NoBackStepNpc": 1,
+      "ForcedStepInSpeedAnyTime": 1
     },
     "id": 307101,
     "idx": 2,
@@ -181374,8 +181374,8 @@
       0
     ],
     "script": {
-      "ForcedActionSpeedAnyTime": 1,
-      "NoBackStepNpc": 1
+      "NoBackStepNpc": 1,
+      "ForcedActionSpeedAnyTime": 1
     },
     "id": 307540,
     "idx": 2,
@@ -183127,8 +183127,8 @@
       0
     ],
     "script": {
-      "ForcedActionSpeedAnyTime": 1,
-      "NoBackStepNpc": 1
+      "NoBackStepNpc": 1,
+      "ForcedActionSpeedAnyTime": 1
     },
     "id": 307615,
     "idx": 2,
@@ -183164,8 +183164,8 @@
       0
     ],
     "script": {
-      "ForcedActionSpeedAnyTime": 1,
-      "NoBackStepNpc": 1
+      "NoBackStepNpc": 1,
+      "ForcedActionSpeedAnyTime": 1
     },
     "id": 307620,
     "idx": 2,
@@ -185119,8 +185119,8 @@
       0
     ],
     "script": {
-      "ForcedActionSpeedAnyTime": 1,
-      "NoBackStepNpc": 1
+      "NoBackStepNpc": 1,
+      "ForcedActionSpeedAnyTime": 1
     },
     "id": 307710,
     "idx": 2,
@@ -488263,6 +488263,212 @@
       0
     ],
     "script": {},
+    "id": 1105620,
+    "idx": 1,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 100,
+    "cond": 0,
+    "aiActId": 1002,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      0
+    ],
+    "avals": [
+      1105621,
+      0
+    ],
+    "script": {},
+    "id": 1105620,
+    "idx": 2,
+    "actNum": -1,
+    "priority": 100,
+    "probability": 100,
+    "cond": 63,
+    "aiActId": 2,
+    "infoText": ""
+  },
+  {
+    "vals": [],
+    "avals": [
+      1105620,
+      0
+    ],
+    "script": {},
+    "id": 1105621,
+    "idx": 1,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 70,
+    "cond": 0,
+    "aiActId": 1002,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      146
+    ],
+    "avals": [
+      1105620,
+      0
+    ],
+    "script": {},
+    "id": 1105621,
+    "idx": 2,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 10,
+    "cond": -92,
+    "aiActId": 1006,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      500
+    ],
+    "avals": [
+      1105622,
+      0
+    ],
+    "script": {},
+    "id": 1105621,
+    "idx": 3,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 10,
+    "cond": 11,
+    "aiActId": 2,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      2
+    ],
+    "avals": [
+      1105623,
+      0
+    ],
+    "script": {},
+    "id": 1105621,
+    "idx": 4,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 10,
+    "cond": 70,
+    "aiActId": 1005,
+    "infoText": ""
+  },
+  {
+    "vals": [],
+    "avals": [
+      1105621,
+      0
+    ],
+    "script": {},
+    "id": 1105622,
+    "idx": 1,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 100,
+    "cond": 0,
+    "aiActId": 1002,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      2
+    ],
+    "avals": [
+      1105623,
+      0
+    ],
+    "script": {},
+    "id": 1105622,
+    "idx": 2,
+    "actNum": -1,
+    "priority": 100,
+    "probability": 100,
+    "cond": 175,
+    "aiActId": 1007,
+    "infoText": ""
+  },
+  {
+    "vals": [],
+    "avals": [
+      0,
+      0
+    ],
+    "script": {},
+    "id": 1105623,
+    "idx": 1,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 100,
+    "cond": 0,
+    "aiActId": 1002,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      0
+    ],
+    "avals": [
+      1105624,
+      0
+    ],
+    "script": {},
+    "id": 1105623,
+    "idx": 2,
+    "actNum": -1,
+    "priority": 100,
+    "probability": 100,
+    "cond": 63,
+    "aiActId": 2,
+    "infoText": ""
+  },
+  {
+    "vals": [],
+    "avals": [
+      1105623,
+      0
+    ],
+    "script": {},
+    "id": 1105624,
+    "idx": 1,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 70,
+    "cond": 0,
+    "aiActId": 1002,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      146
+    ],
+    "avals": [
+      1105623,
+      0
+    ],
+    "script": {},
+    "id": 1105624,
+    "idx": 2,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 30,
+    "cond": -92,
+    "aiActId": 1006,
+    "infoText": ""
+  },
+  {
+    "vals": [],
+    "avals": [
+      0,
+      0
+    ],
+    "script": {},
     "id": 1105630,
     "idx": 1,
     "actNum": -1,
@@ -494266,6 +494472,232 @@
     "actNum": -1,
     "priority": 1,
     "probability": 15,
+    "cond": 175,
+    "aiActId": 1007,
+    "infoText": ""
+  },
+  {
+    "vals": [],
+    "avals": [
+      0,
+      0
+    ],
+    "script": {},
+    "id": 1106280,
+    "idx": 1,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 100,
+    "cond": 0,
+    "aiActId": 1002,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      0
+    ],
+    "avals": [
+      1106281,
+      0
+    ],
+    "script": {},
+    "id": 1106280,
+    "idx": 2,
+    "actNum": -1,
+    "priority": 100,
+    "probability": 100,
+    "cond": 63,
+    "aiActId": 2,
+    "infoText": ""
+  },
+  {
+    "vals": [],
+    "avals": [
+      1106280,
+      0
+    ],
+    "script": {},
+    "id": 1106281,
+    "idx": 1,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 70,
+    "cond": 0,
+    "aiActId": 1002,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      5
+    ],
+    "avals": [
+      1106282,
+      0
+    ],
+    "script": {},
+    "id": 1106281,
+    "idx": 2,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 10,
+    "cond": 70,
+    "aiActId": 1005,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      4
+    ],
+    "avals": [
+      1106282,
+      0
+    ],
+    "script": {},
+    "id": 1106281,
+    "idx": 3,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 10,
+    "cond": 70,
+    "aiActId": 1005,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      3
+    ],
+    "avals": [
+      1106282,
+      0
+    ],
+    "script": {},
+    "id": 1106281,
+    "idx": 4,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 10,
+    "cond": 70,
+    "aiActId": 1005,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      2
+    ],
+    "avals": [
+      1106282,
+      0
+    ],
+    "script": {},
+    "id": 1106281,
+    "idx": 5,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 10,
+    "cond": 70,
+    "aiActId": 1005,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      500
+    ],
+    "avals": [
+      1106282,
+      0
+    ],
+    "script": {},
+    "id": 1106281,
+    "idx": 6,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 10,
+    "cond": 11,
+    "aiActId": 1006,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      2
+    ],
+    "avals": [
+      1106280,
+      0
+    ],
+    "script": {},
+    "id": 1106281,
+    "idx": 7,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 10,
+    "cond": 175,
+    "aiActId": 1007,
+    "infoText": ""
+  },
+  {
+    "vals": [],
+    "avals": [
+      0,
+      0
+    ],
+    "script": {},
+    "id": 1106282,
+    "idx": 1,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 100,
+    "cond": 0,
+    "aiActId": 1002,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      0
+    ],
+    "avals": [
+      1106283,
+      0
+    ],
+    "script": {},
+    "id": 1106282,
+    "idx": 2,
+    "actNum": -1,
+    "priority": 100,
+    "probability": 100,
+    "cond": 63,
+    "aiActId": 2,
+    "infoText": ""
+  },
+  {
+    "vals": [],
+    "avals": [
+      1106282,
+      0
+    ],
+    "script": {},
+    "id": 1106283,
+    "idx": 1,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 70,
+    "cond": 0,
+    "aiActId": 1002,
+    "infoText": ""
+  },
+  {
+    "vals": [
+      2
+    ],
+    "avals": [
+      1106282,
+      0
+    ],
+    "script": {},
+    "id": 1106283,
+    "idx": 2,
+    "actNum": -1,
+    "priority": 1,
+    "probability": 30,
     "cond": 175,
     "aiActId": 1007,
     "infoText": ""
@@ -1368245,8 +1368677,8 @@
       0
     ],
     "script": {
-      "ForcedActionSpeedAnyTime": 1,
-      "NoBackStepNpc": 1
+      "NoBackStepNpc": 1,
+      "ForcedActionSpeedAnyTime": 1
     },
     "id": 94090900,
     "idx": 2,
@@ -1370144,8 +1370576,8 @@
       94090901
     ],
     "script": {
-      "ForcedStepInSpeedAnyTime": 1,
-      "NoBackStepNpc": 1
+      "NoBackStepNpc": 1,
+      "ForcedStepInSpeedAnyTime": 1
     },
     "id": 94091000,
     "idx": 2,
@@ -1639635,8 +1640067,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94164630,
     "idx": 2,
@@ -1639674,8 +1640106,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94164630,
     "idx": 4,
@@ -1640229,8 +1640661,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94164640,
     "idx": 2,
@@ -1640268,8 +1640700,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94164640,
     "idx": 4,
@@ -1640763,8 +1641195,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94164650,
     "idx": 2,
@@ -1640802,8 +1641234,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94164650,
     "idx": 4,
@@ -1641277,8 +1641709,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94164665,
     "idx": 2,
@@ -1641316,8 +1641748,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94164665,
     "idx": 4,
@@ -1641545,8 +1641977,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94164675,
     "idx": 2,
@@ -1641584,8 +1642016,8 @@
       0
     ],
     "script": {
-      "includeUnsubState": 1,
-      "forcedSkillSpeed": 1
+      "forcedSkillSpeed": 1,
+      "includeUnsubState": 1
     },
     "id": 94164675,
     "idx": 4,
