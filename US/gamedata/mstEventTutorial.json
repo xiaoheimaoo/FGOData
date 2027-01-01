@@ -45,6 +45,42 @@
   },
   {
     "targetIds": [
+      "[9188]"
+    ],
+    "condIds": [
+      4000217
+    ],
+    "imageIds": [],
+    "textJson": [
+      {
+        "rects": [],
+        "text": "In each Recollection Quest, if the original quest allowed for Recommended Support, you can use the Recommended Support settings configured for that quest.\n\nIf you want to use Recommended Support settings for a Recollection Quest, please set them up in the original quest first.",
+        "textPos": [
+          0,
+          30
+        ],
+        "dlgFontSize": 26,
+        "title": "Recommended Support",
+        "ptPos": [
+          0,
+          0
+        ]
+      }
+    ],
+    "script": {},
+    "eventId": -134,
+    "flagType": 65,
+    "num": 1,
+    "priority": 0,
+    "openType": 18,
+    "condType": 1,
+    "condValue": 1,
+    "condValue2": 0,
+    "condValue3": 0,
+    "flag": 0
+  },
+  {
+    "targetIds": [
       "[9184]"
     ],
     "condIds": [
@@ -618,31 +654,59 @@
       "[3000320,1]",
       "[3000320,2]",
       "[3000320,4]",
+      "[3000404,2]",
       "[3000404,4]",
+      "[3000405,4]",
+      "[3000409,1]",
+      "[3000411,1]",
       "[3000411,2]",
+      "[3000414,3]",
       "[3000414,4]",
       "[3000420,1]",
       "[3000420,5]",
       "[3000505,1]",
+      "[3000516,1]",
+      "[3000521,4]",
       "[3000522,1]",
+      "[3000526,1]",
+      "[3000526,2]",
+      "[3000527,5]",
       "[3000528,3]",
+      "[3000531,2]",
+      "[3000531,3]",
       "[3000531,4]",
       "[3000612,3]",
       "[3000614,2]",
+      "[3000618,2]",
       "[3000618,3]",
+      "[3000621,1]",
       "[3000621,4]",
       "[3000624,3]",
+      "[3000804,7]",
       "[3000808,4]",
+      "[3000810,5]",
+      "[3000905,5]",
       "[3000905,6]",
       "[3000908,6]",
+      "[3000911,3]",
+      "[3000916,2]",
       "[3000920,2]",
       "[3000920,4]",
       "[3001007,2]",
       "[3001303,5]",
       "[3001311,2]",
       "[3001311,5]",
+      "[3001312,5]",
+      "[3001314,3]",
       "[3001320,6]",
-      "[3001326,1]"
+      "[3001323,1]",
+      "[3001326,1]",
+      "[4000205,3]",
+      "[4000206,5]",
+      "[4000208,3]",
+      "[4000210,2]",
+      "[4000212,1]",
+      "[4000214,3]"
     ],
     "condIds": [],
     "imageIds": [
@@ -3959,6 +4023,61 @@
   },
   {
     "targetIds": [
+      "[50025171]",
+      "[50025181]",
+      "[50025191]",
+      "[50025201]",
+      "[50025211]",
+      "[50025221]",
+      "[50025231]",
+      "[50025241]",
+      "[50025251]",
+      "[50025261]",
+      "[50025271]",
+      "[50025281]",
+      "[50025291]",
+      "[50025301]",
+      "[50025311]",
+      "[50025321]",
+      "[50025331]",
+      "[50025341]",
+      "[50025351]",
+      "[50025361]",
+      "[50025371]",
+      "[50025381]",
+      "[50025391]",
+      "[50025401]",
+      "[50025411]",
+      "[50025421]",
+      "[50025431]",
+      "[50025441]",
+      "[50025451]",
+      "[50025461]",
+      "[50025471]",
+      "[50025481]",
+      "[50025491]",
+      "[50025501]",
+      "[50025511]"
+    ],
+    "condIds": [],
+    "imageIds": [
+      2018
+    ],
+    "textJson": [],
+    "script": {},
+    "eventId": -6,
+    "flagType": 32,
+    "num": 20,
+    "priority": 0,
+    "openType": 34,
+    "condType": 0,
+    "condValue": 0,
+    "condValue2": 0,
+    "condValue3": 0,
+    "flag": 0
+  },
+  {
+    "targetIds": [
       "[1]"
     ],
     "condIds": [],
@@ -4628,7 +4747,7 @@
   },
   {
     "targetIds": [
-      "[10817]"
+      "[10840]"
     ],
     "condIds": [],
     "imageIds": [
@@ -28545,6 +28664,41 @@
     ],
     "script": {},
     "eventId": 80509,
+    "flagType": 65,
+    "num": 1,
+    "priority": 2,
+    "openType": 2,
+    "condType": 113,
+    "condValue": 0,
+    "condValue2": 0,
+    "condValue3": 0,
+    "flag": 0
+  },
+  {
+    "targetIds": [
+      "[]"
+    ],
+    "condIds": [
+      20140702
+    ],
+    "imageIds": [],
+    "textJson": [
+      {
+        "text": "Ordeal Call I Clear Support Campaign Recollection Quests Unlocked!\n\nNow that you've cleared \"Ordeal Call I: Zero Compass Inner Domain, Paper Moon,\" you can access its \"Recollection Quests\" [FFA500]on the \"Ordeal Call I\" map.[-]\n\nAccess the \"Recollection Quests\" to [FFA500]revisit the most memorable adventures and battles[-] from \"Ordeal Call I.\"\n\nIf you're confident in your skills and in the mood for a challenge, you can also try your hand at the ultra-high difficulty \"Super Recollection Quests!\"\n\n",
+        "dlgFontSize": 20,
+        "rects": [],
+        "textPos": [
+          0,
+          30
+        ],
+        "ptPos": [
+          0,
+          0
+        ]
+      }
+    ],
+    "script": {},
+    "eventId": 80515,
     "flagType": 65,
     "num": 1,
     "priority": 2,
